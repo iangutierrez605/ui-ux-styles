@@ -1,0 +1,207 @@
+<div style="width: 100%; min-height: 2000px; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0F0F0F">
+
+<nav class="navbar navbar-expand-lg navbar-uxrd py-0" aria-label="Primary" style="border-bottom: 1px solid #2B2B2B">
+<div class="container-xxl px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem; letter-spacing: -0.01em"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav me-auto ms-3">
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="bulletins-search.html">Bulletins</a></li>
+<li class="nav-item"><a class="nav-link" href="sme-search.html">SME Directory</a></li>
+<li class="nav-item"><a class="nav-link" href="appr.html">Apprenticeships</a></li>
+<li class="nav-item"><a class="nav-link" href="ks-search.html">Knowledge Sharing</a></li>
+<li class="nav-item"><a class="nav-link" href="admin-home.html">Admin</a></li>
+</ul>
+<form class="d-flex me-3" role="search" style="width: 300px">
+<label for="gsearch" class="visually-hidden">Search everything</label>
+<div class="input-group input-group-sm">
+<span class="input-group-text" style="background: #2B2B2B; border-color: #2B2B2B; color: #D6D6D6"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></span>
+<input id="gsearch" class="form-control" type="search" placeholder="Search people, bulletins, sessions" style="background: #2B2B2B; border-color: #2B2B2B; color: #fff">
+</div>
+</form>
+<button class="btn btn-link p-1 me-2" type="button" aria-label="Notifications" style="color: #fff"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"></path><path d="M10 21h4"></path></svg></button>
+<button class="btn btn-link d-flex align-items-center gap-2 p-1 text-white text-decoration-none" type="button" aria-label="User menu for Jordan Reyes">
+<span class="avatar avatar-sm" style="background: #5C5C5C">JR</span>
+<span style="font-size: 0.875rem; font-weight: 500">Jordan Reyes</span>
+<svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+</button>
+</div>
+</nav>
+
+<header style="position: relative; height: 360px; overflow: hidden; background: #0F0F0F">
+<img src="assets/hero.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div class="container-xxl px-4 h-100 d-flex flex-column justify-content-center" style="position: relative">
+<div style="max-width: 620px">
+<div class="mb-3" style="font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #BDBDBD">Monday, November 16</div>
+<h1 class="mb-3" style="font-size: 3rem; font-weight: 700; letter-spacing: -0.03em; color: #FFFFFF">Welcome back, Jordan</h1>
+<p class="mb-0" style="font-size: 1.125rem; color: #D6D6D6">Find an expert, stay current on bulletins, and keep your apprenticeships on track.</p>
+</div>
+</div>
+</header>
+
+<section aria-label="Modules" style="border-bottom: 1px solid #D6D6D6">
+<div class="container-xxl px-4">
+<div class="row g-0">
+<div class="col-3 text-center px-4 py-5" style="border-right: 1px solid #E6E6E6">
+<span class="tile-icon mb-3" style="width: 56px; height: 56px"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"></path><path d="M15 9a3 3 0 0 1 0 6"></path><path d="M18 6a7 7 0 0 1 0 12"></path></svg></span>
+<h2 class="h5 mb-1">Bulletins</h2>
+<p class="small text-secondary mb-3">Command Media, Process Notices and other official updates.</p>
+<a class="btn btn-primary btn-sm px-3" href="bulletins-search.html">Bulletins</a>
+</div>
+<div class="col-3 text-center px-4 py-5" style="border-right: 1px solid #E6E6E6">
+<span class="tile-icon mb-3" style="width: 56px; height: 56px"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0"></path><path d="M16 4.5a3.5 3.5 0 0 1 0 7"></path><path d="M18 14.5a6.5 6.5 0 0 1 3.5 5.5"></path></svg></span>
+<h2 class="h5 mb-1">SME Directory</h2>
+<p class="small text-secondary mb-3">Search subject matter experts by discipline, skill or org.</p>
+<a class="btn btn-primary btn-sm px-3" href="sme-search.html">Find an expert</a>
+</div>
+<div class="col-3 text-center px-4 py-5" style="border-right: 1px solid #E6E6E6">
+<span class="tile-icon mb-3" style="width: 56px; height: 56px"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px"><path d="m2 9 10-5 10 5-10 5z"></path><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"></path></svg></span>
+<h2 class="h5 mb-1">Apprenticeships</h2>
+<p class="small text-secondary mb-3">Pair with a teacher, track milestones and log progress.</p>
+<a class="btn btn-primary btn-sm px-3" href="appr.html">My apprenticeships</a>
+</div>
+<div class="col-3 text-center px-4 py-5">
+<span class="tile-icon mb-3" style="width: 56px; height: 56px"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"></path><path d="M4 17a3 3 0 0 1 3-3h11"></path></svg></span>
+<h2 class="h5 mb-1">Knowledge Sharing</h2>
+<p class="small text-secondary mb-3">Lunch &amp; Learn sessions, recordings and materials.</p>
+<a class="btn btn-primary btn-sm px-3" href="ks-search.html">Find a session</a>
+</div>
+</div>
+</div>
+</section>
+
+<main class="container-xxl px-4 py-5">
+<div class="row g-4 mb-5">
+<div class="col-5">
+<section class="card h-100" aria-labelledby="lb">
+<div class="card-header d-flex justify-content-between align-items-center py-3 px-4">
+<h2 id="lb" class="h5 mb-0">Latest bulletins</h2>
+<a href="bulletins-search.html" class="small fw-semibold">All bulletins</a>
+</div>
+<div class="list-group list-group-flush">
+<a href="bulletins-search.html" class="list-group-item list-group-item-action px-4 py-3">
+<div class="d-flex justify-content-between align-items-center mb-1"><span class="badge badge-type-red">Command Media</span><time class="small text-secondary" datetime="2026-11-13">Nov 13</time></div>
+<div class="fw-semibold">Revision C: Engineering drawing release and change control</div>
+</a>
+<a href="bulletins-search.html" class="list-group-item list-group-item-action px-4 py-3">
+<div class="d-flex justify-content-between align-items-center mb-1"><span class="badge badge-type">Process Notice</span><time class="small text-secondary" datetime="2026-11-11">Nov 11</time></div>
+<div class="fw-semibold">Updated peer review checklist for flight software builds</div>
+</a>
+<a href="bulletins-search.html" class="list-group-item list-group-item-action px-4 py-3">
+<div class="d-flex justify-content-between align-items-center mb-1"><span class="badge badge-type">Process Notice</span><time class="small text-secondary" datetime="2026-11-06">Nov 6</time></div>
+<div class="fw-semibold">Torque verification records move to the new MES form</div>
+</a>
+<a href="bulletins-search.html" class="list-group-item list-group-item-action px-4 py-3">
+<div class="d-flex justify-content-between align-items-center mb-1"><span class="badge badge-type-red">Command Media</span><time class="small text-secondary" datetime="2026-10-30">Oct 30</time></div>
+<div class="fw-semibold">Supplier first-article inspection requirements</div>
+</a>
+</div>
+</section>
+</div>
+
+<div class="col-4 d-flex flex-column gap-4">
+<section class="card" aria-labelledby="ll">
+<div class="card-header d-flex justify-content-between align-items-center py-3 px-4">
+<h2 id="ll" class="h5 mb-0">Upcoming Lunch &amp; Learns</h2>
+<a href="ks-search.html" class="small fw-semibold">See all</a>
+</div>
+<div class="list-group list-group-flush">
+<a href="ks-detail.html" class="list-group-item list-group-item-action px-4 py-3 d-flex gap-3 align-items-center">
+<div class="date-block upcoming"><div class="m">Nov</div><div class="d">18</div><div class="w">Wed</div></div>
+<div><div class="fw-semibold">Intro to model-based systems engineering</div><div class="small text-secondary">12:00 PM · Bldg 4, Rm 210</div></div>
+</a>
+<a href="ks-detail.html" class="list-group-item list-group-item-action px-4 py-3 d-flex gap-3 align-items-center">
+<div class="date-block upcoming"><div class="m">Nov</div><div class="d">20</div><div class="w">Fri</div></div>
+<div><div class="fw-semibold">Thermal margins in avionics enclosures</div><div class="small text-secondary">12:00 PM · Teams</div></div>
+</a>
+<a href="ks-detail.html" class="list-group-item list-group-item-action px-4 py-3 d-flex gap-3 align-items-center">
+<div class="date-block upcoming"><div class="m">Dec</div><div class="d">2</div><div class="w">Wed</div></div>
+<div><div class="fw-semibold">Writing testable requirements</div><div class="small text-secondary">11:30 AM · Bldg 1 Auditorium</div></div>
+</a>
+</div>
+</section>
+
+<section class="card" aria-labelledby="ma">
+<div class="card-header d-flex justify-content-between align-items-center py-3 px-4">
+<h2 id="ma" class="h5 mb-0">My apprenticeships</h2>
+<a href="appr.html" class="small fw-semibold">Open dashboard</a>
+</div>
+<div class="card-body px-4">
+<div class="row g-0 text-center border rounded mb-3">
+<div class="col-6 py-3 border-end"><div class="fs-3 fw-bold lh-1">3</div><div class="small text-secondary mt-1">My apprentices</div></div>
+<div class="col-6 py-3"><div class="fs-3 fw-bold lh-1">1</div><div class="small text-secondary mt-1">My teachers</div></div>
+</div>
+<div class="eyebrow mb-2">Next milestone due</div>
+<a href="appr-detail.html" class="d-flex align-items-center gap-3 text-body text-decoration-none">
+<span class="avatar avatar-md">PS</span>
+<div class="flex-grow-1"><div class="fw-semibold">Draft a test procedure</div><div class="small text-secondary">With Priya Shah</div></div>
+<div class="small fw-semibold text-red text-nowrap">Nov 24</div>
+</a>
+</div>
+</section>
+</div>
+
+<div class="col-3">
+<section class="card h-100" aria-labelledby="ql">
+<div class="card-header py-3 px-4"><h2 id="ql" class="h5 mb-0">Quick links</h2></div>
+<ul class="list-group list-group-flush small">
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Command Media library<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Drawing release (PLM)<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Change requests<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Requirements management<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Lab scheduling<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Calibration lookup<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Engineering forms<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Supplier portal<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Training records<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Org chart<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">IT help desk<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+<li class="list-group-item px-4 py-2"><a href="#" class="d-flex justify-content-between align-items-center text-body text-decoration-none fw-medium" style="min-height: 32px">Travel &amp; expense<svg class="icon icon-sm text-secondary" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg></a></li>
+</ul>
+</section>
+</div>
+</div>
+
+<section aria-labelledby="res">
+<h2 id="res" class="h4 mb-4">Help &amp; resources</h2>
+<div class="row g-4">
+<div class="col-4">
+<a href="#" class="card h-100 text-body text-decoration-none overflow-hidden">
+<img src="assets/card-getting-started.svg" alt="" style="width: 100%; height: 200px; object-fit: cover; border-bottom: 1px solid #D6D6D6">
+<div class="card-body p-4">
+<h3 class="h4 mb-2">Getting Started</h3>
+<p class="text-secondary mb-3">New here? A five-minute tour of the four modules and how to set up your SME profile.</p>
+<span class="fw-semibold" style="color: #B3182A">Start the tour →</span>
+</div>
+</a>
+</div>
+<div class="col-4">
+<a href="#" class="card h-100 text-body text-decoration-none overflow-hidden">
+<img src="assets/card-faqs.svg" alt="" style="width: 100%; height: 200px; object-fit: cover; border-bottom: 1px solid #D6D6D6">
+<div class="card-body p-4">
+<h3 class="h4 mb-2">FAQs</h3>
+<p class="text-secondary mb-3">Answers on bulletin approvals, apprenticeship requests and updating your profile.</p>
+<span class="fw-semibold" style="color: #B3182A">Read the FAQs →</span>
+</div>
+</a>
+</div>
+<div class="col-4">
+<a href="#" class="card h-100 text-body text-decoration-none overflow-hidden">
+<img src="assets/card-feedback.svg" alt="" style="width: 100%; height: 200px; object-fit: cover; border-bottom: 1px solid #D6D6D6">
+<div class="card-body p-4">
+<h3 class="h4 mb-2">Submit Feedback</h3>
+<p class="text-secondary mb-3">Found a problem or have an idea? Tell the team that runs this site.</p>
+<span class="fw-semibold" style="color: #B3182A">Send feedback →</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="border-top: 1px solid #D6D6D6; background: #FAFAFA">
+<div class="container-xxl px-4 py-4 d-flex justify-content-between small text-secondary">
+<span>[App name] · Internal use only</span>
+<span><a href="#" class="text-secondary me-3">Accessibility</a><a href="#" class="text-secondary">Contact the site team</a></span>
+</div>
+</footer>
+</div>

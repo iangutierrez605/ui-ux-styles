@@ -1,0 +1,65 @@
+/* =====================================================================
+   Progress stepper (bulletin wizard, option A)
+   Markup:
+     <ol class="stepper" aria-label="Bulletin steps">
+       <li class="done"><span class="dot">✓</span><span>Type</span><span class="bar"></span></li>
+       <li class="active" aria-current="step"><span class="dot">2</span><span>Basics</span><span class="bar"></span></li>
+       <li><span class="dot">3</span><span>Content</span></li>
+     </ol>
+   States: upcoming (grey), active (red), done (red + check, red connector)
+   ===================================================================== */
+.stepper {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stepper li {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--uxrd-color-grey-700);
+  font-size: var(--uxrd-font-size-sm);
+  font-weight: var(--uxrd-font-weight-semibold);
+}
+.stepper li:last-child {
+  flex: 0 0 auto;
+}
+
+.stepper .dot {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: var(--uxrd-border-width-strong) solid var(--uxrd-color-grey-400);
+  border-radius: var(--uxrd-radius-circle);
+  background-color: var(--uxrd-color-white);
+  color: var(--uxrd-color-grey-700);
+  font-size: var(--uxrd-font-size-sm);
+}
+
+.stepper .bar {
+  flex: 1 1 auto;
+  height: 2px;
+  margin: 0 0.75rem;
+  background-color: var(--uxrd-color-grey-300);
+}
+
+.stepper li.active,
+.stepper li.done {
+  color: var(--uxrd-color-black);
+}
+.stepper li.active .dot,
+.stepper li.done .dot {
+  border-color: var(--uxrd-color-primary);
+  background-color: var(--uxrd-color-primary);
+  color: var(--uxrd-color-white);
+}
+.stepper li.done .bar {
+  background-color: var(--uxrd-color-primary);
+}

@@ -1,0 +1,55 @@
+<div style="width: 100%; height: 900px; position: relative; overflow: hidden; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0F0F0F">
+<nav class="navbar navbar-uxrd py-0" aria-label="Primary">
+<div class="container-fluid px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav flex-row me-auto ms-3">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="admin-home.html">Admin</a></li>
+</ul>
+</div>
+</nav>
+<div style="display: flex">
+<div style="width: 248px; height: 860px; background: #FAFAFA; border-right: 1px solid #D6D6D6"></div>
+<div class="px-5 py-4" style="flex: 1 1 auto"><h1 class="h2 mb-4">All apprenticeships</h1>
+<table class="table mb-0"><thead><tr><th scope="col">Apprentice</th><th scope="col">Teacher</th><th scope="col">Apprenticeship</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><td>Ben Novak</td><td>Jordan Reyes</td><td>CFD for electronics cooling</td><td><span class="badge badge-status-hold">On hold</span></td></tr>
+<tr><td>Leah Brandt</td><td>Tomás Herrera</td><td>Additive design rules</td><td><span class="badge badge-status-active">Active</span></td></tr>
+<tr><td>Julia Wren</td><td>Avery Kim</td><td>Tolerance analysis</td><td><span class="badge badge-status-active">Active</span></td></tr>
+</tbody></table></div>
+</div>
+
+<div class="modal-backdrop show" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 10; opacity: 0.45; background: #0F0F0F"></div>
+<div class="modal d-block" role="alertdialog" aria-modal="true" aria-labelledby="delTitle" aria-describedby="delDesc" style="position: absolute; inset: 0; z-index: 20; overflow: visible">
+<div class="modal-dialog" style="margin-top: 120px; max-width: 540px">
+<div class="modal-content" style="border: 1px solid #D6D6D6; border-radius: 6px">
+<div class="modal-header px-4 py-3" style="border-bottom: 1px solid #D6D6D6">
+<h2 id="delTitle" class="h5 mb-0">Delete this apprenticeship?</h2>
+<a href="admin-appr.html" class="btn-close" aria-label="Cancel and close"></a>
+</div>
+<div class="modal-body px-4 py-4">
+<div class="d-flex align-items-center gap-3 border rounded px-3 py-3 mb-3">
+<span class="avatar avatar-md">BN</span>
+<div class="small"><div class="fw-semibold" style="font-size: 0.9375rem">CFD for electronics cooling</div><div class="text-secondary">Ben Novak with Jordan Reyes · On hold</div></div>
+</div>
+<p id="delDesc" class="mb-2">This permanently removes the apprenticeship and everything in it:</p>
+<ul class="small mb-3">
+<li>5 milestones (1 completed)</li>
+<li>14 comments and 3 attached files</li>
+<li>It disappears from both people’s dashboards</li>
+</ul>
+<div class="bg-panel rounded px-3 py-3 small mb-3">
+<div class="fw-semibold mb-1">Want to keep the history?</div>
+<div class="text-secondary mb-2">Mark it Completed or leave it On hold instead. Both keep the record.</div>
+<a href="admin-appr.html" class="fw-semibold">Change status instead</a>
+</div>
+<div class="form-check mb-0"><input class="form-check-input" type="checkbox" id="del-notify" checked><label class="form-check-label small" for="del-notify">Email Ben Novak and Jordan Reyes that it was removed</label></div>
+</div>
+<div class="modal-footer px-4 py-3" style="border-top: 1px solid #D6D6D6">
+<a href="admin-appr.html" class="btn btn-outline-secondary">Cancel</a>
+<a href="admin-appr.html" class="btn btn-primary">Delete apprenticeship</a>
+</div>
+</div>
+</div>
+</div>
+</div>

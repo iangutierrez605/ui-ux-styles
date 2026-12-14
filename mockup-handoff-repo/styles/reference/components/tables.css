@@ -1,0 +1,70 @@
+/* =====================================================================
+   Tables (SME results, Lunch & Learn results, admin lists)
+   States: default, hover row, selected row, past (muted) row,
+   sortable header
+   ===================================================================== */
+.table {
+  --bs-table-color: var(--uxrd-color-black);
+  --bs-table-border-color: var(--uxrd-color-grey-300);
+  --bs-table-striped-bg: var(--uxrd-color-grey-50);
+  --bs-table-hover-bg: var(--uxrd-color-grey-100);
+  --bs-table-active-bg: var(--uxrd-color-primary-subtle);
+  font-size: var(--uxrd-font-size-md);
+}
+
+.table > thead th {
+  background-color: var(--uxrd-color-grey-100);
+  border-bottom: var(--uxrd-border-width) solid var(--uxrd-color-grey-300);
+  color: var(--uxrd-color-grey-800);
+  font-size: var(--uxrd-font-size-xs);
+  font-weight: var(--uxrd-font-weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Sortable header button inherits header text styling */
+.table > thead th .btn-link {
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+/* Selected row (admin bulk select) */
+.table tr.is-selected > * {
+  --bs-table-bg-state: var(--uxrd-color-primary-subtle);
+}
+
+/* Past session row: muted, still >= 4.5:1 */
+.table tr.row-past > * {
+  color: var(--uxrd-color-grey-700);
+}
+.table tr.row-past .title {
+  color: var(--uxrd-color-grey-800);
+}
+
+/* Section divider row inside a table ("PAST SESSIONS") */
+.table tr.row-divider > * {
+  background-color: var(--uxrd-color-grey-100);
+}
+
+/* Bulk action bar that sits on top of a table */
+.table-bulk-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--uxrd-spacer-2) var(--uxrd-spacer-3);
+  border-radius: var(--uxrd-radius-md) var(--uxrd-radius-md) 0 0;
+  background-color: var(--uxrd-color-black);
+  color: var(--uxrd-color-white);
+}
+.table-bulk-bar .btn:not(.btn-primary) {
+  color: var(--uxrd-color-white);
+  border: var(--uxrd-border-width) solid var(--uxrd-color-grey-700);
+}

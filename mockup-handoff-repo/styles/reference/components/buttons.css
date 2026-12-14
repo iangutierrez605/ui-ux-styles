@@ -1,0 +1,62 @@
+/* =====================================================================
+   Buttons
+   Variants used: .btn-primary (red, one per view), .btn-dark (Save draft),
+   .btn-outline-secondary (Cancel, Browse), .btn-link (Edit, Reset)
+   States: default, hover, active, focus, disabled
+   ===================================================================== */
+.btn {
+  --bs-btn-font-weight: var(--uxrd-font-weight-semibold);
+  --bs-btn-padding-x: var(--uxrd-spacer-3);
+  --bs-btn-border-radius: var(--uxrd-radius-md);
+  --bs-btn-focus-box-shadow: 0 0 0 var(--uxrd-focus-ring-width) var(--uxrd-focus-ring-color);
+}
+
+.btn-primary {
+  --bs-btn-color: var(--uxrd-color-white);
+  --bs-btn-bg: var(--uxrd-color-primary);
+  --bs-btn-border-color: var(--uxrd-color-primary);
+  --bs-btn-hover-color: var(--uxrd-color-white);
+  --bs-btn-hover-bg: var(--uxrd-color-primary-hover);
+  --bs-btn-hover-border-color: var(--uxrd-color-primary-hover);
+  --bs-btn-active-color: var(--uxrd-color-white);
+  --bs-btn-active-bg: var(--uxrd-color-primary-active);
+  --bs-btn-active-border-color: var(--uxrd-color-primary-active);
+  --bs-btn-disabled-color: var(--uxrd-color-white);
+  --bs-btn-disabled-bg: var(--uxrd-color-primary);
+  --bs-btn-disabled-border-color: var(--uxrd-color-primary);
+}
+
+.btn-dark {
+  --bs-btn-bg: var(--uxrd-color-black);
+  --bs-btn-border-color: var(--uxrd-color-black);
+  --bs-btn-hover-bg: var(--uxrd-color-grey-900);
+  --bs-btn-hover-border-color: var(--uxrd-color-grey-900);
+  --bs-btn-active-bg: var(--uxrd-color-grey-900);
+  --bs-btn-active-border-color: var(--uxrd-color-grey-900);
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--uxrd-color-black);
+  --bs-btn-border-color: var(--uxrd-color-grey-400);
+  --bs-btn-hover-color: var(--uxrd-color-black);
+  --bs-btn-hover-bg: var(--uxrd-color-grey-100);
+  --bs-btn-hover-border-color: var(--uxrd-color-grey-500);
+  --bs-btn-active-color: var(--uxrd-color-black);
+  --bs-btn-active-bg: var(--uxrd-color-grey-200);
+  --bs-btn-active-border-color: var(--uxrd-color-grey-500);
+  --bs-btn-disabled-color: var(--uxrd-color-grey-600);
+  --bs-btn-disabled-border-color: var(--uxrd-color-grey-300);
+}
+
+.btn-link {
+  --bs-btn-color: var(--uxrd-color-primary-text);
+  --bs-btn-hover-color: var(--uxrd-color-primary-active);
+  --bs-btn-active-color: var(--uxrd-color-primary-active);
+  text-decoration: none;
+  font-weight: var(--uxrd-font-weight-semibold);
+}
+
+/* Close (X) button focus ring */
+.btn-close {
+  --bs-btn-close-focus-shadow: 0 0 0 var(--uxrd-focus-ring-width) var(--uxrd-focus-ring-color);
+}

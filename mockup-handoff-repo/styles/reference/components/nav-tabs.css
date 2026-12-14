@@ -1,0 +1,40 @@
+/* =====================================================================
+   Tabs (apprenticeship dashboard and detail, admin SME)
+   Markup: <ul class="nav nav-tabs">
+   Style: no boxed tabs - text with a red underline on the active tab
+   States: default, hover, active, focus
+   ===================================================================== */
+.nav-tabs {
+  --bs-nav-tabs-border-color: var(--uxrd-color-grey-300);
+  --bs-nav-tabs-border-width: var(--uxrd-border-width);
+  --bs-nav-tabs-link-active-color: var(--uxrd-color-black);
+  --bs-nav-tabs-link-active-bg: transparent;
+  --bs-nav-tabs-link-active-border-color: transparent transparent var(--uxrd-color-primary);
+  --bs-nav-link-color: var(--uxrd-color-grey-800);
+  --bs-nav-link-hover-color: var(--uxrd-color-black);
+  --bs-nav-link-font-weight: var(--uxrd-font-weight-semibold);
+}
+
+.nav-tabs .nav-link {
+  margin-bottom: -1px;
+  border: 0;
+  border-bottom: var(--uxrd-border-width-indicator) solid transparent;
+  background: transparent;
+}
+
+.nav-tabs .nav-link.active,
+.nav-tabs .nav-link[aria-selected="true"] {
+  border-bottom-color: var(--uxrd-color-primary);
+}
+
+.nav-tabs .nav-link:focus-visible {
+  box-shadow: 0 0 0 var(--uxrd-focus-ring-width) var(--uxrd-focus-ring-color);
+}
+
+/* Pills (used only if needed) follow the black "selected" pattern */
+.nav-pills {
+  --bs-nav-pills-link-active-bg: var(--uxrd-color-black);
+  --bs-nav-pills-link-active-color: var(--uxrd-color-white);
+  --bs-nav-link-color: var(--uxrd-color-grey-900);
+  --bs-nav-link-hover-color: var(--uxrd-color-black);
+}

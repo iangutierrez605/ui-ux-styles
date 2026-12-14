@@ -1,0 +1,93 @@
+<div style="width: 100%; min-height: 1300px; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0F0F0F">
+<nav class="navbar navbar-expand-lg navbar-uxrd py-0" aria-label="Primary">
+<div class="container-fluid px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav me-auto ms-3">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="bulletins-search.html">Bulletins</a></li>
+<li class="nav-item"><a class="nav-link" href="sme-search.html">SME Directory</a></li>
+<li class="nav-item"><a class="nav-link" href="appr.html">Apprenticeships</a></li>
+<li class="nav-item"><a class="nav-link" href="ks-search.html">Knowledge Sharing</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="admin-home.html">Admin</a></li>
+</ul>
+<button class="btn btn-link d-flex align-items-center gap-2 p-1 text-white text-decoration-none" type="button" aria-label="User menu for Jordan Reyes"><span class="avatar avatar-sm" style="background: #5C5C5C">JR</span><span style="font-size: 0.875rem; font-weight: 500">Jordan Reyes</span></button>
+</div>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap; align-items: stretch">
+<aside style="flex: 1 1 240px; max-width: 248px; border-right: 1px solid #D6D6D6; background: #FAFAFA; min-height: 1240px" aria-label="Admin sections">
+<div class="px-3 pt-4 pb-2"><span class="eyebrow">Admin</span></div>
+<div class="list-group list-group-flush section-nav" style="background: transparent">
+<a href="admin-home.html" class="list-group-item list-group-item-action active" aria-current="page" style="background-color: #FBEAEC">Overview</a>
+<a href="admin-bulletins.html" class="list-group-item list-group-item-action" style="background: transparent">Bulletins<span class="badge badge-status-requested ms-auto">3</span></a>
+<a href="admin-sme.html" class="list-group-item list-group-item-action" style="background: transparent">SME Directory<span class="badge badge-status-requested ms-auto">5</span></a>
+<a href="admin-appr.html" class="list-group-item list-group-item-action" style="background: transparent">Apprenticeships<span class="badge badge-status-requested ms-auto">6</span></a>
+<a href="admin-ks.html" class="list-group-item list-group-item-action" style="background: transparent">Knowledge Sharing<span class="badge badge-status-requested ms-auto">2</span></a>
+</div>
+<div class="px-3 pt-4 pb-2"><span class="eyebrow">System</span></div>
+<div class="list-group list-group-flush section-nav">
+<a href="#" class="list-group-item list-group-item-action" style="background: transparent">Lists &amp; categories</a>
+<a href="#" class="list-group-item list-group-item-action" style="background: transparent">Admins &amp; roles</a>
+<a href="#" class="list-group-item list-group-item-action" style="background: transparent">Audit log</a>
+</div>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0" class="px-5 py-4">
+<h1 class="h2 mb-1">Admin overview</h1>
+<p class="text-secondary mb-4">Everything waiting on an admin across all four modules.</p>
+
+<div class="row g-3 mb-5">
+<div class="col-3"><a href="admin-bulletins.html" class="card h-100 text-body text-decoration-none"><div class="card-body p-4"><div class="eyebrow mb-2">Bulletins</div><div class="d-flex align-items-baseline gap-2"><span class="fs-2 fw-bold lh-1">3</span><span class="small fw-semibold text-red">awaiting approval</span></div><div class="small text-secondary mt-2">214 published · 9 drafts</div></div></a></div>
+<div class="col-3"><a href="admin-sme.html" class="card h-100 text-body text-decoration-none"><div class="card-body p-4"><div class="eyebrow mb-2">SME Directory</div><div class="d-flex align-items-baseline gap-2"><span class="fs-2 fw-bold lh-1">5</span><span class="small fw-semibold text-red">flagged by directory sync</span></div><div class="small text-secondary mt-2">412 active · 38 inactive</div></div></a></div>
+<div class="col-3"><a href="admin-appr.html" class="card h-100 text-body text-decoration-none"><div class="card-body p-4"><div class="eyebrow mb-2">Apprenticeships</div><div class="d-flex align-items-baseline gap-2"><span class="fs-2 fw-bold lh-1">6</span><span class="small fw-semibold text-red">overdue milestones</span></div><div class="small text-secondary mt-2">42 active · 7 on hold · 4 requests</div></div></a></div>
+<div class="col-3"><a href="admin-ks.html" class="card h-100 text-body text-decoration-none"><div class="card-body p-4"><div class="eyebrow mb-2">Knowledge Sharing</div><div class="d-flex align-items-baseline gap-2"><span class="fs-2 fw-bold lh-1">2</span><span class="small fw-semibold text-red">proposed sessions</span></div><div class="small text-secondary mt-2">11 upcoming · 3 missing materials</div></div></a></div>
+</div>
+
+<div class="row g-4">
+<div class="col-7">
+<section class="card" aria-labelledby="na">
+<div class="card-header px-4 py-3"><h2 id="na" class="h5 mb-0">Needs attention</h2></div>
+<ul class="list-group list-group-flush">
+<li class="list-group-item px-4 py-3 d-flex align-items-center gap-3">
+<span class="badge badge-type-red" style="width: 120px">Bulletin</span>
+<div class="flex-grow-1"><div class="fw-semibold">Supplier first-article inspection requirements</div><div class="small text-secondary">Command Media · submitted by Samuel Fischer · 2 days ago</div></div>
+<a href="admin-bulletins.html" class="btn btn-outline-secondary btn-sm">Review</a>
+</li>
+<li class="list-group-item px-4 py-3 d-flex align-items-center gap-3">
+<span class="badge badge-type" style="width: 120px">SME</span>
+<div class="flex-grow-1"><div class="fw-semibold">Tomás Herrera left the company directory</div><div class="small text-secondary">Still listed as an SME and a teacher on 1 apprenticeship</div></div>
+<a href="admin-sme.html" class="btn btn-outline-secondary btn-sm">Resolve</a>
+</li>
+<li class="list-group-item px-4 py-3 d-flex align-items-center gap-3">
+<span class="badge badge-type" style="width: 120px">Apprenticeship</span>
+<div class="flex-grow-1"><div class="fw-semibold">Ben Novak · CFD for electronics cooling</div><div class="small text-secondary">On hold 45 days · no activity since Oct 2</div></div>
+<a href="admin-appr.html" class="btn btn-outline-secondary btn-sm">Open</a>
+</li>
+<li class="list-group-item px-4 py-3 d-flex align-items-center gap-3">
+<span class="badge badge-type" style="width: 120px">Session</span>
+<div class="flex-grow-1"><div class="fw-semibold">Proposed: Intro to digital thread</div><div class="small text-secondary">Lunch &amp; Learn · proposed by Marcus Bell</div></div>
+<a href="admin-ks.html" class="btn btn-outline-secondary btn-sm">Review</a>
+</li>
+<li class="list-group-item px-4 py-3 d-flex align-items-center gap-3">
+<span class="badge badge-type" style="width: 120px">Session</span>
+<div class="flex-grow-1"><div class="fw-semibold">Heat sinks: selection and sizing</div><div class="small text-secondary">Held Oct 7 · no materials uploaded</div></div>
+<a href="admin-ks.html" class="btn btn-outline-secondary btn-sm">Add materials</a>
+</li>
+</ul>
+</section>
+</div>
+<div class="col-5">
+<section class="card" aria-labelledby="ra">
+<div class="card-header px-4 py-3 d-flex justify-content-between align-items-center"><h2 id="ra" class="h5 mb-0">Recent admin activity</h2><a href="#" class="small fw-semibold">Audit log</a></div>
+<ul class="list-group list-group-flush small">
+<li class="list-group-item px-4 py-3 d-flex gap-3"><span class="avatar avatar-sm">AL</span><div><span class="fw-semibold">Ana Lopez</span> deleted apprenticeship <span class="fw-semibold">Fixture design basics</span><div class="text-secondary">Today, 9:41 AM</div></div></li>
+<li class="list-group-item px-4 py-3 d-flex gap-3"><span class="avatar avatar-sm">JR</span><div><span class="fw-semibold">You</span> approved bulletin <span class="fw-semibold">PN-0482</span><div class="text-secondary">Nov 11, 3:12 PM</div></div></li>
+<li class="list-group-item px-4 py-3 d-flex gap-3"><span class="avatar avatar-sm">AL</span><div><span class="fw-semibold">Ana Lopez</span> marked <span class="fw-semibold">Ruth Walker</span> inactive in the SME Directory<div class="text-secondary">Nov 10, 11:05 AM</div></div></li>
+<li class="list-group-item px-4 py-3 d-flex gap-3"><span class="avatar avatar-sm">JR</span><div><span class="fw-semibold">You</span> added the series type <span class="fw-semibold">Deep Dive</span><div class="text-secondary">Nov 6, 2:30 PM</div></div></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</div>

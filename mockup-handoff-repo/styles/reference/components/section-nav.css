@@ -1,0 +1,48 @@
+/* =====================================================================
+   Section nav (bulletin option B left nav, admin sidebar)
+   Markup: <div class="list-group list-group-flush section-nav"> + <a class="list-group-item">
+   States: default, hover, current (red left edge + tint), complete, to-do
+   ===================================================================== */
+.section-nav .list-group-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-left: var(--uxrd-border-width-indicator) solid transparent;
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--uxrd-color-grey-900);
+  font-size: var(--uxrd-font-size-md);
+  font-weight: var(--uxrd-font-weight-medium);
+}
+
+.section-nav .list-group-item.active,
+.section-nav .list-group-item[aria-current] {
+  border-left-color: var(--uxrd-color-primary);
+  background-color: var(--uxrd-color-primary-subtle);
+  color: var(--uxrd-color-black);
+  font-weight: var(--uxrd-font-weight-semibold);
+}
+
+/* Completion markers */
+.check-done,
+.check-todo {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--uxrd-radius-circle);
+}
+.check-done {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--uxrd-color-black);
+  color: var(--uxrd-color-white);
+}
+.check-todo {
+  border: var(--uxrd-border-width-strong) solid var(--uxrd-color-grey-400);
+}
+.section-nav .active .check-todo {
+  border-color: var(--uxrd-color-primary);
+}

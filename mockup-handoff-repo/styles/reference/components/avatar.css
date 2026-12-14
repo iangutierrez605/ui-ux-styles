@@ -1,0 +1,45 @@
+/* =====================================================================
+   Avatar
+   Directory photos are only 100x100px, so avatars NEVER exceed 64px.
+   - <img class="avatar" src="..." alt="Name">        photo
+   - <span class="avatar" aria-hidden="true">AK</span> initials fallback
+   Sizes: .avatar-sm 32 | .avatar-md 40 | .avatar (default) 48 | .avatar-lg 64
+   48px is the default in lists and tables.
+   ===================================================================== */
+.avatar {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: var(--uxrd-avatar-lg);
+  height: var(--uxrd-avatar-lg);
+  overflow: hidden;
+  border-radius: var(--uxrd-radius-circle);
+  background-color: var(--uxrd-color-grey-600);  /* initials: white on grey = 5.3:1 */
+  color: var(--uxrd-color-white);
+  font-size: var(--uxrd-font-size-base);
+  font-weight: var(--uxrd-font-weight-semibold);
+  letter-spacing: 0.02em;
+  object-fit: cover;
+}
+
+.avatar-sm {
+  width: var(--uxrd-avatar-sm);
+  height: var(--uxrd-avatar-sm);
+  font-size: var(--uxrd-font-size-xs);
+}
+.avatar-md {
+  width: var(--uxrd-avatar-md);
+  height: var(--uxrd-avatar-md);
+  font-size: var(--uxrd-font-size-md);
+}
+.avatar-lg {
+  width: var(--uxrd-avatar-xl);
+  height: var(--uxrd-avatar-xl);
+  font-size: 1.25rem;
+}
+
+/* Background shown behind a photo while it loads */
+img.avatar {
+  background-color: var(--uxrd-color-grey-400);
+}

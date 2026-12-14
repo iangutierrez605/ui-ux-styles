@@ -1,0 +1,72 @@
+/* =====================================================================
+   Badges
+   - .badge-type / .badge-type-red : bulletin and series type (outlined)
+   - .badge-skill                  : specialties, levels, "+N more"
+   - .badge-status-*               : apprenticeship / item status
+   - .badge-inactive               : inactive SME (dashed outline)
+   Status badges stay black/grey with one red tint, and always have a
+   text label (never color alone).
+   ===================================================================== */
+.badge {
+  --bs-badge-font-weight: var(--uxrd-font-weight-semibold);
+  --bs-badge-border-radius: var(--uxrd-radius-sm);
+  letter-spacing: 0.01em;
+}
+
+/* Bulletin / series type */
+.badge-type,
+.badge-type-red {
+  border: var(--uxrd-border-width) solid var(--uxrd-color-black);
+  background-color: var(--uxrd-color-white);
+  color: var(--uxrd-color-black);
+  font-size: var(--uxrd-font-size-2xs);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.badge-type-red {             /* Command Media */
+  border-color: var(--uxrd-color-primary);
+  color: var(--uxrd-color-primary-hover);
+}
+
+/* Skills, specialties, levels */
+.badge-skill {
+  background-color: var(--uxrd-color-grey-200);
+  color: var(--uxrd-color-grey-900);
+  font-size: var(--uxrd-font-size-xs);
+  font-weight: var(--uxrd-font-weight-medium);
+}
+
+/* Status */
+.badge-status-active {        /* Active, Published */
+  background-color: var(--uxrd-color-black);
+  color: var(--uxrd-color-white);
+}
+.badge-status-hold {          /* On hold, Draft */
+  border: var(--uxrd-border-width) solid var(--uxrd-color-grey-600);
+  background-color: var(--uxrd-color-white);
+  color: var(--uxrd-color-grey-800);
+}
+.badge-status-done {          /* Completed, Archived, Declined */
+  background-color: var(--uxrd-color-grey-200);
+  color: var(--uxrd-color-grey-900);
+}
+.badge-status-requested {     /* Requested, counts that need attention */
+  background-color: var(--uxrd-color-primary-subtle);
+  color: var(--uxrd-color-primary-active);
+}
+
+/* Bulletin workflow statuses reuse the ones above:
+   Draft = .badge-status-done, Pending = .badge-status-hold,
+   In review = .badge-status-requested, Approved = .badge-status-active */
+.badge-status-rejected {      /* Rejected - returned with notes */
+  border: var(--uxrd-border-width) solid var(--uxrd-color-primary);
+  background-color: var(--uxrd-color-white);
+  color: var(--uxrd-color-primary-hover);
+}
+
+/* Inactive SME */
+.badge-inactive {
+  border: var(--uxrd-border-width) dashed var(--uxrd-color-grey-500);
+  background-color: var(--uxrd-color-white);
+  color: var(--uxrd-color-grey-700);
+}
