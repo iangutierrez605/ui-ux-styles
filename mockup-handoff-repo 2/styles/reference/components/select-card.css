@@ -1,0 +1,38 @@
+/* =====================================================================
+   Selectable card (bulletin type picker)
+   Markup:
+     <input type="radio" class="btn-check" name="type" id="t-cm">
+     <label class="select-card" for="t-cm">...</label>
+   States: default, hover, selected (2px red border), focus, disabled
+   ===================================================================== */
+.select-card {
+  display: block;
+  height: 100%;
+  padding: 1.25rem;
+  border: var(--uxrd-border-width) solid var(--uxrd-color-grey-300);
+  border-radius: var(--uxrd-radius-md);
+  background-color: var(--uxrd-color-white);
+  cursor: pointer;
+}
+.select-card:hover {
+  border-color: var(--uxrd-color-grey-500);
+}
+
+/* Selected: 2px border, padding reduced by 1px so content doesn't shift */
+.btn-check:checked + .select-card,
+.select-card.selected {
+  padding: calc(1.25rem - 1px);
+  border: var(--uxrd-border-width-strong) solid var(--uxrd-accent);
+  background-color: var(--uxrd-color-white);
+}
+
+.btn-check:focus-visible + .select-card {
+  box-shadow: 0 0 0 var(--uxrd-focus-ring-width) var(--uxrd-focus-ring-color);
+}
+
+.select-card.disabled,
+.select-card[aria-disabled="true"] {
+  background-color: var(--uxrd-color-grey-50);
+  color: var(--uxrd-color-grey-700);
+  cursor: not-allowed;
+}

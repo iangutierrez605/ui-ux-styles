@@ -1,0 +1,87 @@
+/* =====================================================================
+   Buttons
+   Variants used: .btn-primary (main action, one per view), .btn-dark
+   (Save draft), .btn-outline-secondary (Cancel, Browse), .btn-link
+   (Edit, Reset), .btn-danger / .btn-outline-danger (Delete)
+   States: default, hover, active, focus, disabled
+   Colors come from the role tokens: --uxrd-action-*, --uxrd-link*,
+   --uxrd-danger*. Change those in uxrd-tokens.css, not here.
+   ===================================================================== */
+.btn {
+  --bs-btn-font-weight: var(--uxrd-font-weight-semibold);
+  --bs-btn-padding-x: var(--uxrd-spacer-3);
+  --bs-btn-border-radius: var(--uxrd-radius-md);
+  --bs-btn-focus-box-shadow: 0 0 0 var(--uxrd-focus-ring-width) var(--uxrd-focus-ring-color);
+}
+
+.btn-primary {
+  --bs-btn-color: var(--uxrd-action-text);
+  --bs-btn-bg: var(--uxrd-action-bg);
+  --bs-btn-border-color: var(--uxrd-action-bg);
+  --bs-btn-hover-color: var(--uxrd-action-text);
+  --bs-btn-hover-bg: var(--uxrd-action-bg-hover);
+  --bs-btn-hover-border-color: var(--uxrd-action-bg-hover);
+  --bs-btn-active-color: var(--uxrd-action-text);
+  --bs-btn-active-bg: var(--uxrd-action-bg-active);
+  --bs-btn-active-border-color: var(--uxrd-action-bg-active);
+  --bs-btn-disabled-color: var(--uxrd-action-text);
+  --bs-btn-disabled-bg: var(--uxrd-action-bg);
+  --bs-btn-disabled-border-color: var(--uxrd-action-bg);
+}
+
+.btn-dark {
+  --bs-btn-bg: var(--uxrd-color-black);
+  --bs-btn-border-color: var(--uxrd-color-black);
+  --bs-btn-hover-bg: var(--uxrd-color-grey-900);
+  --bs-btn-hover-border-color: var(--uxrd-color-grey-900);
+  --bs-btn-active-bg: var(--uxrd-color-grey-900);
+  --bs-btn-active-border-color: var(--uxrd-color-grey-900);
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--uxrd-color-black);
+  --bs-btn-border-color: var(--uxrd-color-grey-400);
+  --bs-btn-hover-color: var(--uxrd-color-black);
+  --bs-btn-hover-bg: var(--uxrd-color-grey-100);
+  --bs-btn-hover-border-color: var(--uxrd-color-grey-500);
+  --bs-btn-active-color: var(--uxrd-color-black);
+  --bs-btn-active-bg: var(--uxrd-color-grey-200);
+  --bs-btn-active-border-color: var(--uxrd-color-grey-500);
+  --bs-btn-disabled-color: var(--uxrd-color-grey-600);
+  --bs-btn-disabled-border-color: var(--uxrd-color-grey-300);
+}
+
+.btn-link {
+  --bs-btn-color: var(--uxrd-link);
+  --bs-btn-hover-color: var(--uxrd-link-hover);
+  --bs-btn-active-color: var(--uxrd-link-hover);
+  text-decoration: none;
+  font-weight: var(--uxrd-font-weight-semibold);
+}
+
+/* Destructive: always behind a confirmation step */
+.btn-danger {
+  --bs-btn-color: var(--uxrd-color-white);
+  --bs-btn-bg: var(--uxrd-danger);
+  --bs-btn-border-color: var(--uxrd-danger);
+  --bs-btn-hover-color: var(--uxrd-color-white);
+  --bs-btn-hover-bg: var(--uxrd-danger-hover);
+  --bs-btn-hover-border-color: var(--uxrd-danger-hover);
+  --bs-btn-active-bg: var(--uxrd-danger-hover);
+  --bs-btn-active-border-color: var(--uxrd-danger-hover);
+}
+.btn-outline-danger {
+  --bs-btn-color: var(--uxrd-danger-text);
+  --bs-btn-border-color: var(--uxrd-danger);
+  --bs-btn-hover-color: var(--uxrd-color-white);
+  --bs-btn-hover-bg: var(--uxrd-danger);
+  --bs-btn-hover-border-color: var(--uxrd-danger);
+  --bs-btn-active-color: var(--uxrd-color-white);
+  --bs-btn-active-bg: var(--uxrd-danger-hover);
+  --bs-btn-active-border-color: var(--uxrd-danger-hover);
+}
+
+/* Close (X) button focus ring */
+.btn-close {
+  --bs-btn-close-focus-shadow: 0 0 0 var(--uxrd-focus-ring-width) var(--uxrd-focus-ring-color);
+}

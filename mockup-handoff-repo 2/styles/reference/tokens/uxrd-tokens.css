@@ -1,0 +1,203 @@
+/* =====================================================================
+   UXRD design tokens
+   ---------------------------------------------------------------------
+   THE ONLY FILE WITH RAW VALUES. Every other file reads these variables.
+
+   - Colors are pre-filled with the values used in the mockups so the
+     app renders correctly today. Replace each one marked FILL IN with
+     the official value from the UXRD documentation.
+   - If the UXRD docs use different variable names, rename them here
+     (and search/replace across /components) - nothing else needs to
+     change.
+   - Contrast notes are against white (#FFFFFF). Keep text colors at
+     4.5:1 or higher for WCAG AA.
+   ===================================================================== */
+:root {
+  /* ---------- Brand color: primary (the single red accent) ---------- */
+  --uxrd-color-primary: #CD1C2F;              /* FILL IN - buttons, active states, stepper. 5.5:1 */
+  --uxrd-color-primary-rgb: 205, 28, 47;      /* FILL IN - same color as R, G, B (Bootstrap needs this) */
+  --uxrd-color-primary-hover: #A81626;        /* FILL IN - ~15% darker than primary. 7.4:1 */
+  --uxrd-color-primary-active: #8F1320;       /* FILL IN - ~25% darker than primary */
+  --uxrd-color-primary-text: #B3182A;         /* FILL IN - red used as text or links. Must be >= 4.5:1 */
+  --uxrd-color-primary-text-rgb: 179, 24, 42; /* FILL IN - same as above as R, G, B */
+  --uxrd-color-primary-subtle: #FBEAEC;       /* FILL IN - pale red tint, backgrounds only */
+  --uxrd-color-primary-border-subtle: #F0B7BE;/* FILL IN - pale red border */
+
+  /* ---------- Brand color: neutrals ---------- */
+  --uxrd-color-black: #0F0F0F;                /* FILL IN - nav bar, headings, body text. 19.2:1 */
+  --uxrd-color-black-rgb: 15, 15, 15;         /* FILL IN - same as above as R, G, B */
+  --uxrd-color-white: #FFFFFF;
+  --uxrd-color-grey-900: #2B2B2B;             /* FILL IN - hover on dark, strong labels */
+  --uxrd-color-grey-800: #4A4A4A;             /* FILL IN - table headers, tab text. 8.9:1 */
+  --uxrd-color-grey-700: #5C5C5C;             /* FILL IN - secondary text. 6.7:1 */
+  --uxrd-color-grey-700-rgb: 92, 92, 92;      /* FILL IN - same as above as R, G, B */
+  --uxrd-color-grey-600: #6B6B6B;             /* FILL IN - muted text, initials avatar. 5.3:1 (lightest grey allowed for text) */
+  --uxrd-color-grey-500: #8A8A8A;             /* FILL IN - icons, dashed borders (non-text only) */
+  --uxrd-color-grey-400: #BDBDBD;             /* FILL IN - control borders (non-text only) */
+  --uxrd-color-grey-300: #D6D6D6;             /* FILL IN - default 1px borders */
+  --uxrd-color-grey-200: #E6E6E6;             /* FILL IN - skill badges, progress track */
+  --uxrd-color-grey-100: #F4F4F4;             /* FILL IN - panels, table header */
+  --uxrd-color-grey-50:  #FAFAFA;             /* FILL IN - stripes, subtle backgrounds */
+
+  /* =================================================================
+     COLOR ROLES - what each color is FOR.
+     Components use only these. To recolor the app, change the values
+     on the right (point them at a different palette color, or paste a
+     hex value). Nothing in /components needs to change.
+     ================================================================= */
+
+  /* Main action button (one per screen: Submit, Search, Apply) */
+  --uxrd-action-bg: var(--uxrd-color-primary);
+  --uxrd-action-bg-rgb: var(--uxrd-color-primary-rgb);   /* keep in step with action-bg */
+  --uxrd-action-bg-hover: var(--uxrd-color-primary-hover);
+  --uxrd-action-bg-active: var(--uxrd-color-primary-active);
+  --uxrd-action-text: var(--uxrd-color-white);
+
+  /* Accent: active nav/tab underline, stepper, progress bar,
+     checked boxes and switches, selected card border, focus border */
+  --uxrd-accent: var(--uxrd-color-primary);
+  --uxrd-accent-rgb: var(--uxrd-color-primary-rgb);       /* keep in step with accent */
+  --uxrd-accent-subtle: var(--uxrd-color-primary-subtle); /* selected row, current section */
+  --uxrd-accent-text: var(--uxrd-color-primary-text);     /* accent used as text */
+
+  /* Links and text buttons (Edit, Reset, See all) */
+  --uxrd-link: var(--uxrd-color-primary-text);
+  --uxrd-link-rgb: var(--uxrd-color-primary-text-rgb);    /* keep in step with link */
+  --uxrd-link-hover: var(--uxrd-color-primary-active);
+
+  /* Selected state in toggles and pagination (Upcoming/Past/All, page 1) */
+  --uxrd-selected-bg: var(--uxrd-color-black);
+  --uxrd-selected-text: var(--uxrd-color-white);
+
+  /* Alerts: overdue dates, "Upcoming" label, validation errors */
+  --uxrd-alert-text: var(--uxrd-color-primary-text);
+
+  /* Destructive actions (Delete) */
+  --uxrd-danger: var(--uxrd-color-primary);
+  --uxrd-danger-hover: var(--uxrd-color-primary-hover);
+  --uxrd-danger-text: var(--uxrd-color-primary-hover);
+
+  /* Status badges. Every status ALWAYS shows its text label too.
+     success = Approved, Active, Published
+     warning = Pending, On hold
+     info    = In review, Requested
+     neutral = Draft, Completed, Archived, Declined
+     danger  = Rejected                                              */
+  --uxrd-status-success-bg: var(--uxrd-color-black);
+  --uxrd-status-success-text: var(--uxrd-color-white);
+  --uxrd-status-success-border: var(--uxrd-color-black);
+  --uxrd-status-warning-bg: var(--uxrd-color-white);
+  --uxrd-status-warning-text: var(--uxrd-color-grey-800);
+  --uxrd-status-warning-border: var(--uxrd-color-grey-600);
+  --uxrd-status-info-bg: var(--uxrd-color-primary-subtle);
+  --uxrd-status-info-text: var(--uxrd-color-primary-active);
+  --uxrd-status-info-border: var(--uxrd-color-primary-subtle);
+  --uxrd-status-neutral-bg: var(--uxrd-color-grey-200);
+  --uxrd-status-neutral-text: var(--uxrd-color-grey-900);
+  --uxrd-status-neutral-border: var(--uxrd-color-grey-200);
+  --uxrd-status-danger-bg: var(--uxrd-color-white);
+  --uxrd-status-danger-text: var(--uxrd-color-primary-hover);
+  --uxrd-status-danger-border: var(--uxrd-color-primary);
+
+  /* Type badge for Command Media (outlined) */
+  --uxrd-type-highlight: var(--uxrd-color-primary);
+  --uxrd-type-highlight-text: var(--uxrd-color-primary-hover);
+
+  /* ---------- Focus ---------- */
+  --uxrd-focus-ring-color: rgba(var(--uxrd-accent-rgb), 0.35);  /* follows the accent */
+  --uxrd-focus-ring-subtle: rgba(var(--uxrd-accent-rgb), 0.20); /* form fields */
+  --uxrd-focus-ring-width: 0.2rem;
+
+  /* ---------- Overlay ---------- */
+  --uxrd-backdrop-color: #0F0F0F;
+  --uxrd-backdrop-opacity: 0.45;
+
+  /* ---------- Typography ---------- */
+  --uxrd-font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* FILL IN - brand typeface */
+  --uxrd-font-family-mono: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace;
+
+  --uxrd-font-size-2xs: 0.6875rem;  /* 11px - date block month, type badges */
+  --uxrd-font-size-xs: 0.75rem;     /* 12px - eyebrows, table headers, badges */
+  --uxrd-font-size-sm: 0.8125rem;   /* 13px - labels, chips, small text */
+  --uxrd-font-size-md: 0.875rem;    /* 14px - nav links, tables */
+  --uxrd-font-size-base: 0.9375rem; /* 15px - body */
+  --uxrd-font-size-lg: 1rem;        /* 16px */
+
+  --uxrd-font-weight-regular: 400;
+  --uxrd-font-weight-medium: 500;
+  --uxrd-font-weight-semibold: 600;
+  --uxrd-font-weight-solid: 700;    /* headings */
+
+  --uxrd-line-height-base: 1.5;
+  --uxrd-line-height-tight: 1.15;
+  --uxrd-letter-spacing-heading: -0.02em;
+  --uxrd-letter-spacing-caps: 0.06em;
+
+  /* ---------- Spacing (matches Bootstrap's 1-5 scale) ---------- */
+  --uxrd-spacer-0: 0;
+  --uxrd-spacer-1: 0.25rem;  /* 4px */
+  --uxrd-spacer-2: 0.5rem;   /* 8px */
+  --uxrd-spacer-3: 1rem;     /* 16px */
+  --uxrd-spacer-4: 1.5rem;   /* 24px */
+  --uxrd-spacer-5: 3rem;     /* 48px */
+
+  /* ---------- Shape ---------- */
+  --uxrd-border-width: 1px;
+  --uxrd-border-width-strong: 2px;
+  --uxrd-border-width-indicator: 3px;   /* active nav / tab underline */
+  --uxrd-radius-sm: 0.1875rem;          /* 3px - badges */
+  --uxrd-radius-md: 0.25rem;            /* 4px - buttons, inputs, cards */
+  --uxrd-radius-lg: 0.375rem;           /* 6px - modals */
+  --uxrd-radius-pill: 999px;            /* chips, progress */
+  --uxrd-radius-circle: 50%;
+
+  --uxrd-shadow-none: none;
+  --uxrd-shadow-overlay: 0 2px 8px rgba(15, 15, 15, 0.08); /* only for menus and popovers */
+
+  /* ---------- Sizes ---------- */
+  --uxrd-touch-target: 44px;
+  --uxrd-avatar-sm: 32px;
+  --uxrd-avatar-md: 40px;
+  --uxrd-avatar-lg: 48px;   /* default in lists and tables */
+  --uxrd-avatar-xl: 64px;   /* hard maximum - directory photos are only 100x100 */
+  --uxrd-icon-sm: 16px;
+  --uxrd-icon-md: 20px;
+}
+
+/* =====================================================================
+   OPTIONAL PRESETS - examples of recoloring by changing roles only.
+   To try one: add the class to <html> (e.g. <html class="uxrd-preset-calm">).
+   It must go on <html>, not <body>, so Bootstrap's colors pick it up.
+   To make it permanent: copy its values into the :root block above.
+   ===================================================================== */
+
+/* Calm: black main buttons, red only as an accent and for alerts */
+:root.uxrd-preset-calm {
+  --uxrd-action-bg: var(--uxrd-color-black);
+  --uxrd-action-bg-rgb: var(--uxrd-color-black-rgb);
+  --uxrd-action-bg-hover: var(--uxrd-color-grey-900);
+  --uxrd-action-bg-active: var(--uxrd-color-grey-800);
+  --uxrd-link: var(--uxrd-color-black);
+  --uxrd-link-rgb: var(--uxrd-color-black-rgb);
+  --uxrd-link-hover: var(--uxrd-color-primary-text);
+}
+
+/* Bootstrap: Bootstrap's default blue/green/yellow/red for actions and statuses */
+:root.uxrd-preset-bootstrap {
+  --uxrd-action-bg: #0D6EFD;                 /* white text 4.5:1 */
+  --uxrd-action-bg-rgb: 13, 110, 253;
+  --uxrd-action-bg-hover: #0B5ED7;
+  --uxrd-action-bg-active: #0A58CA;
+  --uxrd-link: #0D6EFD;
+  --uxrd-link-rgb: 13, 110, 253;
+  --uxrd-link-hover: #0A58CA;
+  --uxrd-danger: #DC3545;
+  --uxrd-danger-hover: #BB2D3B;
+  --uxrd-danger-text: #B02A37;
+  --uxrd-alert-text: #B02A37;
+  --uxrd-status-success-bg: #198754;  --uxrd-status-success-text: #FFFFFF;  --uxrd-status-success-border: #198754;
+  --uxrd-status-warning-bg: #FFC107;  --uxrd-status-warning-text: #000000;  --uxrd-status-warning-border: #FFC107;
+  --uxrd-status-info-bg: #0DCAF0;     --uxrd-status-info-text: #000000;     --uxrd-status-info-border: #0DCAF0;
+  --uxrd-status-neutral-bg: #6C757D;  --uxrd-status-neutral-text: #FFFFFF;  --uxrd-status-neutral-border: #6C757D;
+  --uxrd-status-danger-bg: #DC3545;   --uxrd-status-danger-text: #FFFFFF;   --uxrd-status-danger-border: #DC3545;
+}

@@ -1,0 +1,107 @@
+<div style="width: 100%; min-height: 1800px; background: #F4F4F4; font-family: Inter, system-ui, sans-serif; color: #0F0F0F; display: flex; flex-direction: column">
+<nav class="navbar navbar-expand-lg navbar-uxrd py-0" aria-label="Primary">
+<div class="container-xxl px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav me-auto ms-3">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="bulletins-search.html">Bulletins</a></li>
+<li class="nav-item"><a class="nav-link" href="sme-search.html">SME Directory</a></li>
+<li class="nav-item"><a class="nav-link" href="appr.html">Apprenticeships</a></li>
+<li class="nav-item"><a class="nav-link" href="ks-search.html">Knowledge Sharing</a></li>
+</ul>
+<button class="btn btn-link d-flex align-items-center gap-2 p-1 text-white text-decoration-none" type="button" aria-label="User menu for Jordan Reyes"><span class="avatar avatar-sm" style="background: #5C5C5C">JR</span><span style="font-size: 0.875rem; font-weight: 500">Jordan Reyes</span></button>
+</div>
+</nav>
+
+<div class="container-xxl px-4 pt-5 pb-5" style="flex: 1 1 auto">
+<nav aria-label="breadcrumb"><ol class="breadcrumb small mb-2"><li class="breadcrumb-item"><a href="bulletins-search.html">Bulletins</a></li><li class="breadcrumb-item active" aria-current="page">New bulletin</li></ol></nav>
+<h1 class="h2 mb-4">Create bulletin</h1>
+
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<aside style="flex: 0 1 260px; position: sticky; top: 24px" aria-label="Form sections">
+<div class="bg-white border rounded py-2">
+<div class="px-3 pt-2 pb-2 d-flex justify-content-between align-items-center"><span class="eyebrow">Sections</span><span class="small text-secondary">2 of 4</span></div>
+<div class="px-3 pb-3"><div class="progress" role="progressbar" aria-label="Sections complete" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width: 50%"></div></div></div>
+<div class="list-group list-group-flush section-nav">
+<a href="#s-type" class="list-group-item list-group-item-action"><span class="check-done" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" style="width: 12px; height: 12px; stroke-width: 3"><path d="m5 12 5 5 9-10"></path></svg></span>Type<span class="visually-hidden">, complete</span></a>
+<a href="#s-basics" class="list-group-item list-group-item-action"><span class="check-done" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" style="width: 12px; height: 12px; stroke-width: 3"><path d="m5 12 5 5 9-10"></path></svg></span>Basics<span class="visually-hidden">, complete</span></a>
+<a href="#s-content" class="list-group-item list-group-item-action active" aria-current="location"><span class="check-todo" aria-hidden="true" style="border-color: #CD1C2F"></span>Content<span class="ms-auto small text-secondary fw-normal">1 required</span></a>
+<a href="#s-aud" class="list-group-item list-group-item-action"><span class="check-todo" aria-hidden="true"></span>Audience &amp; distribution</a>
+</div>
+</div>
+<p class="small text-secondary mt-3 px-1">Changes save automatically every 30 seconds.</p>
+</aside>
+
+<div style="flex: 999 1 560px; min-width: 0; max-width: 860px" class="d-flex flex-column gap-4">
+
+<section id="s-type" class="card" aria-labelledby="h-type">
+<div class="card-body p-4">
+<div class="d-flex justify-content-between align-items-center mb-3"><h2 id="h-type" class="h5 mb-0">Type</h2><span class="small text-secondary d-inline-flex align-items-center gap-1"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Complete</span></div>
+<fieldset><legend class="visually-hidden">Bulletin type</legend>
+<div class="row g-3">
+<div class="col-4"><input type="radio" class="btn-check" name="b-type" id="b-cm" checked><label class="select-card" for="b-cm" style="padding: 1rem"><div class="fw-bold mb-1">Command Media</div><div class="small text-secondary">Formally controlled policies and procedures</div></label></div>
+<div class="col-4"><input type="radio" class="btn-check" name="b-type" id="b-pn"><label class="select-card" for="b-pn" style="padding: 1rem"><div class="fw-bold mb-1">Process Notice</div><div class="small text-secondary">Change to how work gets done</div></label></div>
+<div class="col-4"><div class="select-card disabled" aria-disabled="true" style="padding: 1rem"><div class="fw-bold mb-1">More coming</div><div class="small">Safety alerts, lessons learned</div></div></div>
+</div>
+</fieldset>
+</div>
+</section>
+
+<section id="s-basics" class="card" aria-labelledby="h-basics">
+<div class="card-body p-4">
+<div class="d-flex justify-content-between align-items-center mb-3"><h2 id="h-basics" class="h5 mb-0">Basics</h2><span class="small text-secondary d-inline-flex align-items-center gap-1"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Complete</span></div>
+<div class="mb-3"><label class="form-label" for="b-title">Title</label><input id="b-title" class="form-control" value="Revision C: Engineering drawing release and change control"></div>
+<div class="row g-3">
+<div class="col-4"><label class="form-label" for="b-num">Document number</label><input id="b-num" class="form-control" value="CM-2026-114" readonly style="background: #FAFAFA"><div class="form-text">Auto-assigned</div></div>
+<div class="col-4"><label class="form-label" for="b-eff">Effective date</label><input id="b-eff" class="form-control" type="date" value="2026-12-01"></div>
+<div class="col-4"><label class="form-label" for="b-own">Owner</label><select id="b-own" class="form-select"><option>Jordan Reyes</option></select></div>
+</div>
+</div>
+</section>
+
+<section id="s-content" class="card" aria-labelledby="h-content" style="border-color: #0F0F0F">
+<div class="card-body p-4">
+<div class="d-flex justify-content-between align-items-center mb-3"><h2 id="h-content" class="h5 mb-0">Content</h2><span class="small fw-semibold text-red">1 required field left</span></div>
+<div class="mb-3"><label class="form-label" for="b-sum">Summary</label><textarea id="b-sum" class="form-control" rows="3">Drawings now release through the PLM workflow only. Redlines must reference an approved change request.</textarea><div class="form-text">Shown in the home page feed. Keep it under 300 characters.</div></div>
+<div class="mb-3"><label class="form-label" for="b-chg">What changed <span class="text-red">*</span></label><textarea id="b-chg" class="form-control is-invalid" rows="4" aria-describedby="b-chg-err" style="border-color: #CD1C2F"></textarea><div id="b-chg-err" class="small mt-1 fw-semibold text-red">Describe what changed from the previous revision.</div></div>
+<div><span class="form-label d-block">Attachments</span>
+<div class="border rounded text-center py-4" style="border-style: dashed !important; border-color: #8A8A8A !important; background: #FAFAFA">
+<div class="small mb-2">Drag files here or</div>
+<button class="btn btn-outline-secondary btn-sm bg-white" type="button">Choose files</button>
+<div class="small text-secondary mt-2">PDF, DOCX up to 25 MB</div>
+</div>
+<div class="d-flex align-items-center gap-2 border rounded px-3 py-2 mt-2 small bg-white"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"></path><path d="M14 3v5h5"></path></svg><span class="flex-grow-1">CM-2026-114_RevC.pdf <span class="text-secondary">· 1.2 MB</span></span><button class="btn btn-link btn-sm p-0" type="button" aria-label="Remove CM-2026-114_RevC.pdf">Remove</button></div>
+</div>
+</div>
+</section>
+
+<section id="s-aud" class="card" aria-labelledby="h-aud">
+<div class="card-body p-4">
+<div class="d-flex justify-content-between align-items-center mb-3"><h2 id="h-aud" class="h5 mb-0">Audience &amp; distribution</h2><span class="small text-secondary">Not started</span></div>
+<div class="row g-3 mb-3">
+<div class="col-6"><label class="form-label" for="b-disc">Disciplines</label><select id="b-disc" class="form-select"><option>Select disciplines</option></select></div>
+<div class="col-6"><label class="form-label" for="b-site">Sites</label><select id="b-site" class="form-select"><option>All sites</option></select></div>
+</div>
+<fieldset class="mb-3"><legend class="form-label" style="font-size: 0.8125rem">Notify</legend>
+<div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="n-email"><label class="form-check-label" for="n-email">Email</label></div>
+<div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="n-feed"><label class="form-check-label" for="n-feed">Home page feed</label></div>
+</fieldset>
+<div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="n-ack"><label class="form-check-label" for="n-ack">Require acknowledgment from recipients</label></div>
+</div>
+</section>
+</div>
+</div>
+</div>
+
+<footer style="position: sticky; bottom: 0; background: #FFFFFF; border-top: 1px solid #D6D6D6; z-index: 5">
+<div class="container-xxl px-4 py-3 d-flex justify-content-between align-items-center">
+<span class="small text-secondary">Draft saved 10:52 AM · 2 of 4 sections complete</span>
+<div class="d-flex gap-2">
+<a class="btn btn-outline-secondary" href="bulletins-search.html">Cancel</a>
+<button class="btn btn-dark" type="button">Save draft</button>
+<button class="btn btn-primary px-4" type="button" disabled aria-describedby="pub-hint">Publish for approval</button>
+</div>
+</div>
+<span id="pub-hint" class="visually-hidden">Complete all sections to publish.</span>
+</footer>
+</div>

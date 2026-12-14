@@ -1,0 +1,129 @@
+<div style="width: 100%; min-height: 1400px; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0F0F0F">
+<nav class="navbar navbar-expand-lg navbar-uxrd py-0" aria-label="Primary">
+<div class="container-xxl px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav me-auto ms-3">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="bulletins-search.html">Bulletins</a></li>
+<li class="nav-item"><a class="nav-link" href="sme-search.html">SME Directory</a></li>
+<li class="nav-item"><a class="nav-link" href="appr.html">Apprenticeships</a></li>
+<li class="nav-item"><a class="nav-link" href="ks-search.html">Knowledge Sharing</a></li>
+</ul>
+<form class="d-flex me-3" role="search" style="width: 300px"><label for="gs" class="visually-hidden">Search everything</label><input id="gs" class="form-control form-control-sm" type="search" placeholder="Search people, bulletins, sessions" style="background: #2B2B2B; border-color: #2B2B2B; color: #fff"></form>
+<button class="btn btn-link d-flex align-items-center gap-2 p-1 text-white text-decoration-none" type="button" aria-label="User menu for Jordan Reyes"><span class="avatar avatar-sm" style="background: #5C5C5C">JR</span><span style="font-size: 0.875rem; font-weight: 500">Jordan Reyes</span></button>
+</div>
+</nav>
+
+<div style="background: #F4F4F4; border-bottom: 1px solid #D6D6D6">
+<div class="container-xxl px-4 pt-4">
+<nav aria-label="breadcrumb"><ol class="breadcrumb small mb-2"><li class="breadcrumb-item"><a href="home.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Bulletins</li></ol></nav>
+<h1 class="h2 mb-1">Bulletins</h1>
+<p class="text-secondary mb-4">Command Media, Process Notices and other official updates.</p>
+<nav aria-label="Bulletins sections">
+<ul class="nav nav-tabs border-0">
+<li class="nav-item"><a class="nav-link active px-1 me-4" aria-current="page" href="bulletins-search.html" style="background: transparent">Search bulletins</a></li>
+<li class="nav-item"><a class="nav-link px-1 me-4" href="bulletins-mine.html">My bulletins <span class="badge badge-skill ms-1">6</span></a></li>
+<li class="nav-item"><a class="nav-link px-1 me-4" href="bulletins-approvals.html">Waiting for my approval <span class="badge badge-status-requested ms-1">2</span></a></li>
+<li class="nav-item ms-auto"><a class="nav-link px-1 d-flex align-items-center gap-1" href="wizard-a.html" style="color: #B3182A"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Create bulletin</a></li>
+</ul>
+</nav>
+</div>
+</div>
+
+<main class="container-xxl px-4 py-4">
+<form role="search" aria-label="Search bulletins" class="mb-4">
+<div class="d-flex gap-3 align-items-end mb-3">
+<div style="flex: 1 1 auto">
+<label for="bk" class="form-label">Keywords</label>
+<div class="input-group input-group-lg">
+<span class="input-group-text bg-white"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></span>
+<input id="bk" class="form-control" type="search" value="drawing" style="font-size: 1rem">
+</div>
+</div>
+<button class="btn btn-primary btn-lg px-4" type="submit" style="font-size: 1rem">Search</button>
+</div>
+<div class="row g-3 align-items-end">
+<div class="col"><label for="b-type" class="form-label">Type</label><select id="b-type" class="form-select"><option>All types</option><option>Command Media</option><option>Process Notice</option></select></div>
+<div class="col"><label for="b-num" class="form-label">Number</label><input id="b-num" class="form-control" placeholder="e.g. CM-2026-114"></div>
+<div class="col"><label for="b-from" class="form-label">Effective from</label><input id="b-from" class="form-control" type="date"></div>
+<div class="col"><label for="b-to" class="form-label">Effective to</label><input id="b-to" class="form-control" type="date"></div>
+<div class="col"><label for="b-disc" class="form-label">Discipline</label><select id="b-disc" class="form-select"><option>All disciplines</option></select></div>
+<div class="col"><label for="b-own" class="form-label">Owning organization</label><select id="b-own" class="form-select"><option>Any</option></select></div>
+</div>
+<div class="d-flex gap-4 mt-3">
+<div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="b-ack"><label class="form-check-label small" for="b-ack">Only ones I need to acknowledge</label></div>
+<div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="b-arch"><label class="form-check-label small" for="b-arch">Include archived</label></div>
+</div>
+</form>
+
+<div class="d-flex flex-wrap gap-2 align-items-center mb-3">
+<span class="small text-secondary me-1">Active filters:</span>
+<span class="chip">Keywords: drawing<button class="chip-x" type="button" aria-label="Remove Keywords: drawing"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></span>
+<a href="#" class="small fw-semibold ms-1">Clear all</a>
+</div>
+
+<div class="d-flex justify-content-between align-items-center border-top py-2">
+<div class="fw-semibold">6 bulletins</div>
+<div class="d-flex align-items-center gap-2"><label for="bsort" class="small text-secondary">Sort by</label><select id="bsort" class="form-select form-select-sm" style="width: 180px"><option>Newest first</option><option>Effective date</option><option>Number</option></select></div>
+</div>
+<div style="overflow-x: auto">
+<table class="table table-hover mb-0">
+<thead><tr><th scope="col" style="width: 130px">Number</th><th scope="col">Bulletin</th><th scope="col">Type</th><th scope="col">Effective</th><th scope="col">Owner</th><th scope="col">My acknowledgment</th></tr></thead>
+<tbody>
+<tr>
+<td class="small fw-semibold">CM-2026-114</td>
+<td><a href="#" class="fw-semibold text-body text-decoration-none">Revision C: Engineering drawing release and change control</a><div class="small text-secondary">Drawings now release through the PLM workflow only.</div></td>
+<td><span class="badge badge-type-red">Command Media</span></td>
+<td class="small text-nowrap">Dec 1, 2026</td>
+<td class="small">Jordan Reyes</td>
+<td class="small"><span class="d-inline-flex align-items-center gap-1 fw-semibold text-red"><span class="upcoming-dot" aria-hidden="true"></span>Needed by Dec 15</span></td>
+</tr>
+<tr>
+<td class="small fw-semibold">PN-0479</td>
+<td><a href="#" class="fw-semibold text-body text-decoration-none">Drawing callouts for torque verification records</a><div class="small text-secondary">Torque values move from drawing notes to the MES form.</div></td>
+<td><span class="badge badge-type">Process Notice</span></td>
+<td class="small text-nowrap">Nov 6, 2026</td>
+<td class="small">Samuel Fischer</td>
+<td class="small"><span class="d-inline-flex align-items-center gap-1"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Acknowledged Nov 7</span></td>
+</tr>
+<tr>
+<td class="small fw-semibold">CM-2026-097</td>
+<td><a href="#" class="fw-semibold text-body text-decoration-none">Drawing format and title block standard</a><div class="small text-secondary">New title block fields for export classification.</div></td>
+<td><span class="badge badge-type-red">Command Media</span></td>
+<td class="small text-nowrap">Sep 15, 2026</td>
+<td class="small">Julia Wren</td>
+<td class="small"><span class="d-inline-flex align-items-center gap-1"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Acknowledged Sep 18</span></td>
+</tr>
+<tr>
+<td class="small fw-semibold">PN-0455</td>
+<td><a href="#" class="fw-semibold text-body text-decoration-none">Supplier drawing submittals go through the portal</a><div class="small text-secondary">Email submittals are no longer accepted.</div></td>
+<td><span class="badge badge-type">Process Notice</span></td>
+<td class="small text-nowrap">Aug 3, 2026</td>
+<td class="small">Samuel Fischer</td>
+<td class="small text-secondary">Not required</td>
+</tr>
+<tr>
+<td class="small fw-semibold">CM-2026-081</td>
+<td><a href="#" class="fw-semibold text-body text-decoration-none">GD&amp;T on legacy drawings</a><div class="small text-secondary">When to update legacy drawings to the current standard.</div></td>
+<td><span class="badge badge-type-red">Command Media</span></td>
+<td class="small text-nowrap">Jun 20, 2026</td>
+<td class="small">Avery Kim</td>
+<td class="small"><span class="d-inline-flex align-items-center gap-1"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Acknowledged Jun 22</span></td>
+</tr>
+<tr>
+<td class="small fw-semibold">PN-0430</td>
+<td><a href="#" class="fw-semibold text-body text-decoration-none">Drawing checker sign-off in PLM</a><div class="small text-secondary">Wet signatures replaced by PLM approvals.</div></td>
+<td><span class="badge badge-type">Process Notice</span></td>
+<td class="small text-nowrap">Apr 1, 2026</td>
+<td class="small">Jordan Reyes</td>
+<td class="small text-secondary">Not required</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="d-flex justify-content-between align-items-center pt-3">
+<div class="small text-secondary">Showing 1–6 of 6</div>
+<nav aria-label="Results pages"><ul class="pagination pagination-sm mb-0"><li class="page-item disabled"><a class="page-link" href="#" aria-label="Previous page">‹</a></li><li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li><li class="page-item disabled"><a class="page-link" href="#" aria-label="Next page">›</a></li></ul></nav>
+</div>
+</main>
+</div>

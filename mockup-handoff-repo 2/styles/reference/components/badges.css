@@ -1,0 +1,84 @@
+/* =====================================================================
+   Badges
+   - .badge-type / .badge-type-red : bulletin and series type (outlined)
+   - .badge-skill                  : specialties, levels, "+N more"
+   - .badge-status-*               : apprenticeship / item status
+   - .badge-inactive               : inactive SME (dashed outline)
+   Status badges stay black/grey with one red tint, and always have a
+   text label (never color alone).
+   ===================================================================== */
+.badge {
+  --bs-badge-font-weight: var(--uxrd-font-weight-semibold);
+  --bs-badge-border-radius: var(--uxrd-radius-sm);
+  letter-spacing: 0.01em;
+}
+
+/* Bulletin / series type */
+.badge-type,
+.badge-type-red {
+  border: var(--uxrd-border-width) solid var(--uxrd-color-black);
+  background-color: var(--uxrd-color-white);
+  color: var(--uxrd-color-black);
+  font-size: var(--uxrd-font-size-2xs);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.badge-type-red {             /* Command Media */
+  border-color: var(--uxrd-type-highlight);
+  color: var(--uxrd-type-highlight-text);
+}
+
+/* Skills, specialties, levels */
+.badge-skill {
+  background-color: var(--uxrd-color-grey-200);
+  color: var(--uxrd-color-grey-900);
+  font-size: var(--uxrd-font-size-xs);
+  font-weight: var(--uxrd-font-weight-medium);
+}
+
+/* Status. Colors come from the --uxrd-status-* role tokens.
+   Both the role names and the original names work:
+   success = .badge-status-active    Approved, Active, Published
+   warning = .badge-status-hold      Pending, On hold
+   info    = .badge-status-requested In review, Requested
+   neutral = .badge-status-done      Draft, Completed, Archived, Declined
+   danger  = .badge-status-rejected  Rejected                         */
+.badge-status-success, .badge-status-active,
+.badge-status-warning, .badge-status-hold,
+.badge-status-info, .badge-status-requested,
+.badge-status-neutral, .badge-status-done,
+.badge-status-danger, .badge-status-rejected {
+  border: var(--uxrd-border-width) solid transparent;
+}
+.badge-status-success, .badge-status-active {
+  border-color: var(--uxrd-status-success-border);
+  background-color: var(--uxrd-status-success-bg);
+  color: var(--uxrd-status-success-text);
+}
+.badge-status-warning, .badge-status-hold {
+  border-color: var(--uxrd-status-warning-border);
+  background-color: var(--uxrd-status-warning-bg);
+  color: var(--uxrd-status-warning-text);
+}
+.badge-status-info, .badge-status-requested {
+  border-color: var(--uxrd-status-info-border);
+  background-color: var(--uxrd-status-info-bg);
+  color: var(--uxrd-status-info-text);
+}
+.badge-status-neutral, .badge-status-done {
+  border-color: var(--uxrd-status-neutral-border);
+  background-color: var(--uxrd-status-neutral-bg);
+  color: var(--uxrd-status-neutral-text);
+}
+.badge-status-danger, .badge-status-rejected {
+  border-color: var(--uxrd-status-danger-border);
+  background-color: var(--uxrd-status-danger-bg);
+  color: var(--uxrd-status-danger-text);
+}
+
+/* Inactive SME */
+.badge-inactive {
+  border: var(--uxrd-border-width) dashed var(--uxrd-color-grey-500);
+  background-color: var(--uxrd-color-white);
+  color: var(--uxrd-color-grey-700);
+}

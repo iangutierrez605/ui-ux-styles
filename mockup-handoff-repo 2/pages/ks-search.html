@@ -1,0 +1,130 @@
+<div style="width: 100%; min-height: 1400px; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0F0F0F">
+
+<nav class="navbar navbar-expand-lg navbar-uxrd py-0" aria-label="Primary">
+<div class="container-xxl px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav me-auto ms-3">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="bulletins-search.html">Bulletins</a></li>
+<li class="nav-item"><a class="nav-link" href="sme-search.html">SME Directory</a></li>
+<li class="nav-item"><a class="nav-link" href="appr.html">Apprenticeships</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Knowledge Sharing</a></li>
+</ul>
+<form class="d-flex me-3" role="search" style="width: 300px"><label for="gs" class="visually-hidden">Search everything</label><input id="gs" class="form-control form-control-sm" type="search" placeholder="Search people, bulletins, sessions" style="background: #2B2B2B; border-color: #2B2B2B; color: #fff"></form>
+<button class="btn btn-link d-flex align-items-center gap-2 p-1 text-white text-decoration-none" type="button" aria-label="User menu for Jordan Reyes"><span class="avatar avatar-sm" style="background: #5C5C5C">JR</span><span style="font-size: 0.875rem; font-weight: 500">Jordan Reyes</span></button>
+</div>
+</nav>
+
+<div style="background: #F4F4F4; border-bottom: 1px solid #D6D6D6">
+<div class="container-xxl px-4 pt-4 pb-4">
+<nav aria-label="breadcrumb"><ol class="breadcrumb small mb-2"><li class="breadcrumb-item"><a href="home.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Knowledge Sharing</li></ol></nav>
+<div class="d-flex justify-content-between align-items-end mb-4">
+<div><h1 class="h2 mb-1">Lunch &amp; Learn sessions</h1><p class="text-secondary mb-0">Find a session to attend, or catch up on materials from past ones.</p></div>
+<a class="btn btn-dark" href="#"><svg class="icon icon-sm me-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Propose a session</a>
+</div>
+<form role="search" aria-label="Session filters">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end" class="mb-3">
+<div style="flex: 1 1 520px">
+<label for="kw" class="form-label">Keywords</label>
+<div class="input-group input-group-lg">
+<span class="input-group-text bg-white"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></span>
+<input id="kw" class="form-control" type="search" value="thermal" style="font-size: 1rem">
+</div>
+</div>
+<fieldset style="flex: 0 0 auto">
+<legend class="form-label" style="font-size: 0.8125rem">When</legend>
+<div class="btn-group" role="group" style="height: 48px">
+<input type="radio" class="btn-check" name="when" id="w-up"><label class="btn btn-outline-secondary bg-white d-flex align-items-center px-4" for="w-up">Upcoming</label>
+<input type="radio" class="btn-check" name="when" id="w-past"><label class="btn btn-outline-secondary bg-white d-flex align-items-center px-4" for="w-past">Past</label>
+<input type="radio" class="btn-check" name="when" id="w-all" checked><label class="btn btn-outline-secondary d-flex align-items-center px-4" for="w-all">All</label>
+</div>
+</fieldset>
+</div>
+<div class="row g-3 align-items-end">
+<div class="col"><label for="k-series" class="form-label">Series type</label><select id="k-series" class="form-select"><option>All series</option></select></div>
+<div class="col"><label for="k-level" class="form-label">Level</label><select id="k-level" class="form-select"><option>All levels</option></select></div>
+<div class="col"><label for="k-disc" class="form-label">Discipline</label><select id="k-disc" class="form-select"><option>Mechanical Engineering</option></select></div>
+<div class="col"><label for="k-topic" class="form-label">Topic</label><select id="k-topic" class="form-select"><option>All topics</option></select></div>
+<div class="col-auto"><button class="btn btn-primary px-4" type="submit">Search</button></div>
+</div>
+</form>
+</div>
+</div>
+
+<main class="container-xxl px-4 py-4">
+<div class="d-flex flex-wrap gap-2 align-items-center mb-3">
+<span class="small text-secondary me-1">Active filters:</span>
+<span class="chip">Keywords: thermal<button class="chip-x" type="button" aria-label="Remove Keywords: thermal"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></span>
+<span class="chip">Discipline: Mechanical Engineering<button class="chip-x" type="button" aria-label="Remove Discipline: Mechanical Engineering"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></span>
+<span class="chip">When: All<button class="chip-x" type="button" aria-label="Reset When to Upcoming"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></span>
+<a href="#" class="small fw-semibold ms-1">Clear all</a>
+</div>
+<div class="d-flex justify-content-between align-items-center border-top py-2">
+<div class="fw-semibold">7 sessions <span class="text-secondary fw-normal small">· 3 upcoming, 4 past</span></div>
+<div class="d-flex align-items-center gap-2"><label for="ksort" class="small text-secondary">Sort by</label><select id="ksort" class="form-select form-select-sm" style="width: 170px"><option>Date (soonest)</option></select></div>
+</div>
+
+<div style="overflow-x: auto">
+<table class="table table-hover mb-0">
+<thead><tr>
+<th scope="col" style="width: 150px">Date</th><th scope="col">Session</th><th scope="col">Series</th><th scope="col">Level</th><th scope="col">Discipline</th><th scope="col">Location</th><th scope="col">Audience</th><th scope="col" class="text-center">Materials</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><div class="d-flex align-items-center gap-2"><div class="date-block upcoming"><div class="m">Nov</div><div class="d">20</div><div class="w">Fri</div></div><div class="small"><div class="fw-semibold">12:00 PM</div><div class="text-secondary">60 min</div></div></div></td>
+<td><div class="d-flex align-items-center gap-2 mb-1"><span class="upcoming-dot" aria-hidden="true"></span><span class="small fw-semibold text-red">Upcoming</span></div><a href="ks-detail.html" class="fw-semibold text-body text-decoration-none">Thermal margins in avionics enclosures</a><div class="small text-secondary">Grace Liu</div></td>
+<td><span class="badge badge-type">Lunch &amp; Learn</span></td><td>Intermediate</td><td>Mechanical</td>
+<td><a href="#" class="d-inline-flex align-items-center gap-1 small"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"></rect><path d="m16 10 5-3v10l-5-3"></path></svg>Teams link</a></td>
+<td class="small">Mechanical, Electrical</td>
+<td class="text-center"><span class="small text-secondary">After session</span></td>
+</tr>
+<tr>
+<td><div class="d-flex align-items-center gap-2"><div class="date-block upcoming"><div class="m">Dec</div><div class="d">3</div><div class="w">Thu</div></div><div class="small"><div class="fw-semibold">11:30 AM</div><div class="text-secondary">45 min</div></div></div></td>
+<td><div class="d-flex align-items-center gap-2 mb-1"><span class="upcoming-dot" aria-hidden="true"></span><span class="small fw-semibold text-red">Upcoming</span></div><a href="ks-detail.html" class="fw-semibold text-body text-decoration-none">Thermal vacuum testing 101</a><div class="small text-secondary">Priya Shah</div></td>
+<td><span class="badge badge-type">Tech Talk</span></td><td>Introductory</td><td>Test &amp; Evaluation</td>
+<td><span class="d-inline-flex align-items-center gap-1 small"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>Bldg 2, Rm 118</span></td>
+<td class="small">Early career</td>
+<td class="text-center"><span class="small text-secondary">After session</span></td>
+</tr>
+<tr>
+<td><div class="d-flex align-items-center gap-2"><div class="date-block upcoming"><div class="m">Jan</div><div class="d">14</div><div class="w">Thu</div></div><div class="small"><div class="fw-semibold">12:00 PM</div><div class="text-secondary">60 min</div></div></div></td>
+<td><div class="d-flex align-items-center gap-2 mb-1"><span class="upcoming-dot" aria-hidden="true"></span><span class="small fw-semibold text-red">Upcoming</span></div><a href="ks-detail.html" class="fw-semibold text-body text-decoration-none">Conjugate heat transfer with CFD</a><div class="small text-secondary">Grace Liu, Kenji Ota</div></td>
+<td><span class="badge badge-type">Deep Dive</span></td><td>Advanced</td><td>Mechanical</td>
+<td><span class="d-inline-flex align-items-center gap-1 small"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>Bldg 4, Rm 210</span></td>
+<td class="small">Analysts</td>
+<td class="text-center"><span class="small text-secondary">After session</span></td>
+</tr>
+<tr><td colspan="8" class="py-2" style="background: #F4F4F4"><span class="eyebrow">Past sessions</span></td></tr>
+<tr class="row-past">
+<td><div class="d-flex align-items-center gap-2"><div class="date-block past"><div class="m">Oct</div><div class="d">7</div><div class="w">Wed</div></div><div class="small"><div class="fw-semibold">12:00 PM</div><div>60 min</div></div></div></td>
+<td><a href="ks-detail.html" class="title fw-semibold text-decoration-none" style="color: #4A4A4A">Heat sinks: selection and sizing</a><div class="small">Hector Morales</div></td>
+<td><span class="badge badge-skill">Lunch &amp; Learn</span></td><td>Introductory</td><td>Mechanical</td><td class="small">Teams (recorded)</td><td class="small">All engineers</td>
+<td class="text-center"><a href="#" class="d-inline-flex p-2" aria-label="Materials for Heat sinks: selection and sizing" style="color: #0F0F0F"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"></path><path d="M14 3v5h5"></path></svg></a></td>
+</tr>
+<tr class="row-past">
+<td><div class="d-flex align-items-center gap-2"><div class="date-block past"><div class="m">Sep</div><div class="d">16</div><div class="w">Wed</div></div><div class="small"><div class="fw-semibold">12:00 PM</div><div>45 min</div></div></div></td>
+<td><a href="ks-detail.html" class="title fw-semibold text-decoration-none" style="color: #4A4A4A">Thermal interface materials compared</a><div class="small">Leah Brandt</div></td>
+<td><span class="badge badge-skill">Tech Talk</span></td><td>Intermediate</td><td>Materials &amp; Processes</td><td class="small">Bldg 1 Auditorium</td><td class="small">Design, M&amp;P</td>
+<td class="text-center"><a href="#" class="d-inline-flex p-2" aria-label="Materials for Thermal interface materials compared" style="color: #0F0F0F"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"></path><path d="M14 3v5h5"></path></svg></a></td>
+</tr>
+<tr class="row-past">
+<td><div class="d-flex align-items-center gap-2"><div class="date-block past"><div class="m">Aug</div><div class="d">26</div><div class="w">Wed</div></div><div class="small"><div class="fw-semibold">12:00 PM</div><div>60 min</div></div></div></td>
+<td><a href="ks-detail.html" class="title fw-semibold text-decoration-none" style="color: #4A4A4A">Correlating thermal models to test data</a><div class="small">Grace Liu</div></td>
+<td><span class="badge badge-skill">Deep Dive</span></td><td>Advanced</td><td>Mechanical</td><td class="small">Teams (recorded)</td><td class="small">Analysts</td>
+<td class="text-center"><a href="#" class="d-inline-flex p-2" aria-label="Materials for Correlating thermal models to test data" style="color: #0F0F0F"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"></path><path d="M14 3v5h5"></path></svg></a></td>
+</tr>
+<tr class="row-past">
+<td><div class="d-flex align-items-center gap-2"><div class="date-block past"><div class="m">Jul</div><div class="d">9</div><div class="w">Thu</div></div><div class="small"><div class="fw-semibold">11:30 AM</div><div>45 min</div></div></div></td>
+<td><a href="ks-detail.html" class="title fw-semibold text-decoration-none" style="color: #4A4A4A">Thermal basics for new hires</a><div class="small">Omar Haddad</div></td>
+<td><span class="badge badge-skill">Onboarding</span></td><td>Introductory</td><td>Mechanical</td><td class="small">Bldg 2, Rm 118</td><td class="small">Early career</td>
+<td class="text-center"><span class="small">None</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="d-flex justify-content-between align-items-center pt-3">
+<div class="small text-secondary">Showing 1–7 of 7</div>
+<nav aria-label="Results pages"><ul class="pagination pagination-sm mb-0"><li class="page-item disabled"><a class="page-link" href="#" aria-label="Previous page">‹</a></li><li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li><li class="page-item disabled"><a class="page-link" href="#" aria-label="Next page">›</a></li></ul></nav>
+</div>
+</main>
+</div>

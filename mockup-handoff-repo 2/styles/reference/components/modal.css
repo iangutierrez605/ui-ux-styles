@@ -1,0 +1,18 @@
+/* =====================================================================
+   Modal (session detail, delete confirmation)
+   ===================================================================== */
+.modal {
+  --bs-modal-border-color: var(--uxrd-color-grey-300);
+  --bs-modal-border-width: var(--uxrd-border-width);
+  --bs-modal-border-radius: var(--uxrd-radius-lg);
+  --bs-modal-box-shadow: none;
+  --bs-modal-header-border-color: var(--uxrd-color-grey-300);
+  --bs-modal-footer-border-color: var(--uxrd-color-grey-300);
+  --bs-modal-header-padding: var(--uxrd-spacer-3) var(--uxrd-spacer-4);
+  --bs-modal-padding: var(--uxrd-spacer-4);
+}
+
+.modal-backdrop {
+  --bs-backdrop-bg: var(--uxrd-backdrop-color);
+  --bs-backdrop-opacity: var(--uxrd-backdrop-opacity);
+}

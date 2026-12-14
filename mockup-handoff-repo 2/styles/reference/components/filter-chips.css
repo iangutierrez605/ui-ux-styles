@@ -1,0 +1,39 @@
+/* =====================================================================
+   Active-filter chips with remove (X) button
+   Markup:
+     <span class="chip">Discipline: Mechanical
+       <button class="chip-x" type="button" aria-label="Remove Discipline: Mechanical">...</button>
+     </span>
+   States: default, remove-button hover, remove-button focus
+   ===================================================================== */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: var(--uxrd-spacer-1) 0.35rem var(--uxrd-spacer-1) 0.65rem;
+  border: var(--uxrd-border-width) solid var(--uxrd-color-grey-400);
+  border-radius: var(--uxrd-radius-pill);
+  background-color: var(--uxrd-color-white);
+  color: var(--uxrd-color-black);
+  font-size: var(--uxrd-font-size-sm);
+}
+
+.chip .chip-x {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--uxrd-radius-circle);
+  background: transparent;
+  color: var(--uxrd-color-grey-800);
+}
+.chip .chip-x:hover {
+  background-color: var(--uxrd-color-grey-200);
+}
+.chip .chip-x:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--uxrd-focus-ring-width) var(--uxrd-focus-ring-color);
+}

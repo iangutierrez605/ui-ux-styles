@@ -1,0 +1,87 @@
+<div style="width: 100%; min-height: 1120px; background: #F4F4F4; font-family: Inter, system-ui, sans-serif; color: #0F0F0F">
+<nav class="navbar navbar-expand-lg navbar-uxrd py-0" aria-label="Primary">
+<div class="container-xxl px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav me-auto ms-3">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="bulletins-search.html">Bulletins</a></li>
+<li class="nav-item"><a class="nav-link" href="sme-search.html">SME Directory</a></li>
+<li class="nav-item"><a class="nav-link" href="appr.html">Apprenticeships</a></li>
+<li class="nav-item"><a class="nav-link" href="ks-search.html">Knowledge Sharing</a></li>
+</ul>
+<button class="btn btn-link d-flex align-items-center gap-2 p-1 text-white text-decoration-none" type="button" aria-label="User menu for Jordan Reyes"><span class="avatar avatar-sm" style="background: #5C5C5C">JR</span><span style="font-size: 0.875rem; font-weight: 500">Jordan Reyes</span></button>
+</div>
+</nav>
+
+<div class="container px-4 py-5" style="max-width: 1040px">
+<nav aria-label="breadcrumb"><ol class="breadcrumb small mb-2"><li class="breadcrumb-item"><a href="bulletins-search.html">Bulletins</a></li><li class="breadcrumb-item active" aria-current="page">New bulletin</li></ol></nav>
+<div class="d-flex justify-content-between align-items-end mb-4">
+<h1 class="h2 mb-0">Create bulletin</h1>
+<span class="small text-secondary">Draft · not saved yet</span>
+</div>
+
+<div class="card">
+<div class="card-header bg-white px-4 py-4">
+<ol class="stepper" aria-label="Bulletin steps">
+<li class="active" aria-current="step"><span class="dot">1</span><span>Type</span><span class="bar"></span></li>
+<li><span class="dot">2</span><span>Basics</span><span class="bar"></span></li>
+<li><span class="dot">3</span><span>Content</span><span class="bar"></span></li>
+<li><span class="dot">4</span><span>Audience</span><span class="bar"></span></li>
+<li><span class="dot">5</span><span>Review &amp; publish</span></li>
+</ol>
+</div>
+<div class="card-body px-4 py-4">
+<div class="eyebrow mb-1">Step 1 of 5</div>
+<h2 class="h4 mb-1">What kind of bulletin is this?</h2>
+<p class="text-secondary mb-4">The type sets the approval route, numbering and the fields in the next steps.</p>
+
+<fieldset>
+<legend class="visually-hidden">Bulletin type</legend>
+<div class="row g-3">
+<div class="col-4">
+<input type="radio" class="btn-check" name="btype" id="bt-cm" checked>
+<label class="select-card" for="bt-cm">
+<div class="d-flex justify-content-between align-items-start mb-3">
+<span class="tile-icon" style="background: #FBEAEC; color: #A81626"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"></path><path d="M14 3v5h5M9 13h6M9 17h6"></path></svg></span>
+<span class="check-done" style="background: #CD1C2F" aria-hidden="true"><svg class="icon icon-sm" viewBox="0 0 24 24" style="width: 12px; height: 12px; stroke-width: 3"><path d="m5 12 5 5 9-10"></path></svg></span>
+</div>
+<div class="fw-bold mb-1">Command Media</div>
+<div class="small text-secondary mb-3">Policies, procedures and work instructions that are formally controlled.</div>
+<div class="small"><span class="text-secondary">Approval:</span> Document owner + Quality</div>
+</label>
+</div>
+<div class="col-4">
+<input type="radio" class="btn-check" name="btype" id="bt-pn">
+<label class="select-card" for="bt-pn">
+<div class="d-flex justify-content-between align-items-start mb-3">
+<span class="tile-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"></path><path d="M15 9a3 3 0 0 1 0 6"></path></svg></span>
+<span class="check-todo" aria-hidden="true"></span>
+</div>
+<div class="fw-bold mb-1">Process Notice</div>
+<div class="small text-secondary mb-3">Short notices about a change to how work gets done, effective on a date.</div>
+<div class="small"><span class="text-secondary">Approval:</span> Process owner</div>
+</label>
+</div>
+<div class="col-4">
+<div class="select-card disabled" aria-disabled="true">
+<div class="d-flex justify-content-between align-items-start mb-3">
+<span class="tile-icon" style="background: #E6E6E6"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
+</div>
+<div class="fw-bold mb-1">More types coming</div>
+<div class="small mb-3">Safety alerts and lessons learned are planned. Tell us what you need.</div>
+<a href="#" class="small fw-semibold">Suggest a type</a>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+<div class="card-footer bg-white px-4 py-3 d-flex justify-content-between align-items-center">
+<a class="btn btn-outline-secondary" href="bulletins-search.html">Cancel</a>
+<div class="d-flex gap-2">
+<button class="btn btn-link" type="button">Save draft</button>
+<a class="btn btn-primary px-4" href="wizard-a-review.html">Next: Basics</a>
+</div>
+</div>
+</div>
+</div>
+</div>

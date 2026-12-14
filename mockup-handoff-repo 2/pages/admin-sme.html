@@ -1,0 +1,107 @@
+<div style="width: 100%; min-height: 1240px; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0F0F0F">
+<nav class="navbar navbar-expand-lg navbar-uxrd py-0" aria-label="Primary">
+<div class="container-fluid px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav me-auto ms-3">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="bulletins-search.html">Bulletins</a></li>
+<li class="nav-item"><a class="nav-link" href="sme-search.html">SME Directory</a></li>
+<li class="nav-item"><a class="nav-link" href="appr.html">Apprenticeships</a></li>
+<li class="nav-item"><a class="nav-link" href="ks-search.html">Knowledge Sharing</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="admin-home.html">Admin</a></li>
+</ul>
+<button class="btn btn-link d-flex align-items-center gap-2 p-1 text-white text-decoration-none" type="button" aria-label="User menu for Jordan Reyes"><span class="avatar avatar-sm" style="background: #5C5C5C">JR</span><span style="font-size: 0.875rem; font-weight: 500">Jordan Reyes</span></button>
+</div>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap; align-items: stretch">
+<aside style="flex: 1 1 240px; max-width: 248px; border-right: 1px solid #D6D6D6; background: #FAFAFA; min-height: 1180px" aria-label="Admin sections">
+<div class="px-3 pt-4 pb-2"><span class="eyebrow">Admin</span></div>
+<div class="list-group list-group-flush section-nav">
+<a href="admin-home.html" class="list-group-item list-group-item-action" style="background: transparent">Overview</a>
+<a href="admin-bulletins.html" class="list-group-item list-group-item-action" style="background: transparent">Bulletins<span class="badge badge-status-requested ms-auto">3</span></a>
+<a href="admin-sme.html" class="list-group-item list-group-item-action active" aria-current="page" style="background-color: #FBEAEC">SME Directory<span class="badge badge-status-requested ms-auto">5</span></a>
+<a href="admin-appr.html" class="list-group-item list-group-item-action" style="background: transparent">Apprenticeships<span class="badge badge-status-requested ms-auto">6</span></a>
+<a href="admin-ks.html" class="list-group-item list-group-item-action" style="background: transparent">Knowledge Sharing<span class="badge badge-status-requested ms-auto">2</span></a>
+</div>
+<div class="px-3 pt-4 pb-2"><span class="eyebrow">System</span></div>
+<div class="list-group list-group-flush section-nav">
+<a href="#" class="list-group-item list-group-item-action" style="background: transparent">Lists &amp; categories</a>
+<a href="#" class="list-group-item list-group-item-action" style="background: transparent">Admins &amp; roles</a>
+<a href="#" class="list-group-item list-group-item-action" style="background: transparent">Audit log</a>
+</div>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0" class="px-5 py-4">
+<nav aria-label="breadcrumb"><ol class="breadcrumb small mb-2"><li class="breadcrumb-item"><a href="admin-home.html">Admin</a></li><li class="breadcrumb-item active" aria-current="page">SME Directory</li></ol></nav>
+<div class="d-flex justify-content-between align-items-end mb-4">
+<div><h1 class="h2 mb-1">SME Directory</h1><p class="text-secondary mb-0">Add or remove SMEs, set them active or inactive, and maintain disciplines and specialties.</p></div>
+<div class="d-flex gap-2"><a class="btn btn-outline-secondary" href="#">Disciplines &amp; specialties</a><button class="btn btn-primary" type="button">Add SME</button></div>
+</div>
+
+<div class="border rounded px-4 py-3 mb-4 d-flex align-items-center gap-3" style="border-color: #CD1C2F !important; background: #FFFBFB">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="color: #A81626"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16h.01"></path></svg>
+<div class="flex-grow-1"><div class="fw-semibold">5 SMEs changed in the company directory</div><div class="small text-secondary">Last sync today at 6:00 AM. 2 left the company, 3 changed organization.</div></div>
+<button class="btn btn-outline-secondary btn-sm bg-white" type="button">Sync now</button>
+</div>
+
+<div class="d-flex justify-content-between align-items-end mb-3">
+<ul class="nav nav-tabs border-0" role="tablist">
+<li class="nav-item" role="presentation"><button class="nav-link active px-1 me-4" role="tab" aria-selected="true" type="button" style="background: transparent">Flagged <span class="badge badge-status-requested ms-1">5</span></button></li>
+<li class="nav-item" role="presentation"><button class="nav-link px-1 me-4" role="tab" aria-selected="false" type="button">All SMEs <span class="badge badge-skill ms-1">450</span></button></li>
+<li class="nav-item" role="presentation"><button class="nav-link px-1" role="tab" aria-selected="false" type="button">Inactive <span class="badge badge-skill ms-1">38</span></button></li>
+</ul>
+<div><label for="as-q" class="visually-hidden">Search SMEs</label><input id="as-q" class="form-control form-control-sm" type="search" placeholder="Name, discipline or specialty" style="width: 280px"></div>
+</div>
+
+<div style="overflow-x: auto" class="border rounded">
+<table class="table table-hover mb-0">
+<thead><tr><th scope="col">SME</th><th scope="col">Discipline</th><th scope="col">Directory change</th><th scope="col">Used in</th><th scope="col">Active</th><th scope="col" class="text-end">Actions</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="d-flex align-items-center gap-3"><span class="avatar avatar-md">TH</span><div><div class="fw-semibold">Tomás Herrera</div><div class="small text-secondary">Software Engineer IV</div></div></div></td>
+<td class="small">Software Engineering</td>
+<td class="small"><span class="fw-semibold text-red">Left the company</span><div class="text-secondary">Nov 13</div></td>
+<td class="small">1 apprenticeship (teacher) · 1 bulletin owner</td>
+<td><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" role="switch" id="sw1" aria-label="Tomás Herrera active"></div></td>
+<td class="text-end text-nowrap"><a href="admin-appr.html" class="btn btn-outline-secondary btn-sm">Reassign</a> <button class="btn btn-link btn-sm px-2" type="button" aria-label="Remove Tomás Herrera" style="color: #0F0F0F"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+</tr>
+<tr>
+<td><div class="d-flex align-items-center gap-3"><span class="avatar avatar-md">RW</span><div><div class="fw-semibold">Ruth Walker</div><div class="small text-secondary">Engineering Manager</div></div></div></td>
+<td class="small">Electrical Engineering</td>
+<td class="small"><span class="fw-semibold text-red">Left the company</span><div class="text-secondary">Nov 8</div></td>
+<td class="small">Not used</td>
+<td><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" role="switch" id="sw2" aria-label="Ruth Walker active"></div></td>
+<td class="text-end text-nowrap"><button class="btn btn-outline-secondary btn-sm" type="button">Remove</button> <button class="btn btn-link btn-sm px-2" type="button" aria-label="Dismiss flag for Ruth Walker" style="color: #0F0F0F"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></td>
+</tr>
+<tr>
+<td><div class="d-flex align-items-center gap-3"><span class="avatar avatar-md">GL</span><div><div class="fw-semibold">Grace Liu</div><div class="small text-secondary">Senior Engineer</div></div></div></td>
+<td class="small">Mechanical Engineering</td>
+<td class="small">New section: <span class="fw-semibold">Thermal → Fluids</span><div class="text-secondary">Nov 12</div></td>
+<td class="small">2 sessions · 3 apprenticeships</td>
+<td><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" role="switch" id="sw3" checked aria-label="Grace Liu active"></div></td>
+<td class="text-end text-nowrap"><button class="btn btn-outline-secondary btn-sm" type="button">Accept change</button> <a href="sme-detail.html" class="btn btn-link btn-sm px-2" aria-label="Edit Grace Liu"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"></path></svg></a></td>
+</tr>
+<tr>
+<td><div class="d-flex align-items-center gap-3"><span class="avatar avatar-md" role="img" aria-label="Photo of Hector Morales"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="19" r="8" fill="#8A8A8A"></circle><path d="M8 44a16 16 0 0 1 32 0z" fill="#8A8A8A"></path></svg></span><div><div class="fw-semibold">Hector Morales</div><div class="small text-secondary">Staff Engineer</div></div></div></td>
+<td class="small">Mechanical Engineering</td>
+<td class="small">New department: <span class="fw-semibold">Structures</span><div class="text-secondary">Nov 10</div></td>
+<td class="small">1 apprenticeship</td>
+<td><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" role="switch" id="sw4" checked aria-label="Hector Morales active"></div></td>
+<td class="text-end text-nowrap"><button class="btn btn-outline-secondary btn-sm" type="button">Accept change</button> <a href="sme-detail.html" class="btn btn-link btn-sm px-2" aria-label="Edit Hector Morales"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"></path></svg></a></td>
+</tr>
+<tr>
+<td><div class="d-flex align-items-center gap-3"><span class="avatar avatar-md">NA</span><div><div class="fw-semibold">Nadia Amari</div><div class="small text-secondary">Principal Engineer</div></div></div></td>
+<td class="small">Systems Engineering</td>
+<td class="small">New center leader: <span class="fw-semibold">Mark Osei</span><div class="text-secondary">Nov 9</div></td>
+<td class="small">Not used</td>
+<td><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" role="switch" id="sw5" checked aria-label="Nadia Amari active"></div></td>
+<td class="text-end text-nowrap"><button class="btn btn-outline-secondary btn-sm" type="button">Accept change</button> <a href="sme-detail.html" class="btn btn-link btn-sm px-2" aria-label="Edit Nadia Amari"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"></path></svg></a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="d-flex justify-content-end pt-3"><button class="btn btn-link btn-sm" type="button">Accept all organization changes (3)</button></div>
+</main>
+</div>
+</div>

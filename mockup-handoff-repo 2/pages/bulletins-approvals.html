@@ -1,0 +1,84 @@
+<div style="width: 100%; min-height: 1300px; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0F0F0F">
+<nav class="navbar navbar-expand-lg navbar-uxrd py-0" aria-label="Primary">
+<div class="container-xxl px-4">
+<a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="home.html" style="font-size: 1rem"><span style="width: 14px; height: 14px; background: #CD1C2F; display: inline-block"></span>[App name]</a>
+<ul class="navbar-nav me-auto ms-3">
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="bulletins-search.html">Bulletins</a></li>
+<li class="nav-item"><a class="nav-link" href="sme-search.html">SME Directory</a></li>
+<li class="nav-item"><a class="nav-link" href="appr.html">Apprenticeships</a></li>
+<li class="nav-item"><a class="nav-link" href="ks-search.html">Knowledge Sharing</a></li>
+</ul>
+<form class="d-flex me-3" role="search" style="width: 300px"><label for="gs" class="visually-hidden">Search everything</label><input id="gs" class="form-control form-control-sm" type="search" placeholder="Search people, bulletins, sessions" style="background: #2B2B2B; border-color: #2B2B2B; color: #fff"></form>
+<button class="btn btn-link d-flex align-items-center gap-2 p-1 text-white text-decoration-none" type="button" aria-label="User menu for Jordan Reyes"><span class="avatar avatar-sm" style="background: #5C5C5C">JR</span><span style="font-size: 0.875rem; font-weight: 500">Jordan Reyes</span></button>
+</div>
+</nav>
+
+<div style="background: #F4F4F4; border-bottom: 1px solid #D6D6D6">
+<div class="container-xxl px-4 pt-4">
+<nav aria-label="breadcrumb"><ol class="breadcrumb small mb-2"><li class="breadcrumb-item"><a href="home.html">Home</a></li><li class="breadcrumb-item"><a href="bulletins-search.html">Bulletins</a></li><li class="breadcrumb-item active" aria-current="page">Waiting for my approval</li></ol></nav>
+<h1 class="h2 mb-1">Bulletins</h1>
+<p class="text-secondary mb-4">Command Media, Process Notices and other official updates.</p>
+<nav aria-label="Bulletins sections">
+<ul class="nav nav-tabs border-0">
+<li class="nav-item"><a class="nav-link px-1 me-4" href="bulletins-search.html">Search bulletins</a></li>
+<li class="nav-item"><a class="nav-link px-1 me-4" href="bulletins-mine.html">My bulletins <span class="badge badge-skill ms-1">6</span></a></li>
+<li class="nav-item"><a class="nav-link active px-1 me-4" aria-current="page" href="bulletins-approvals.html" style="background: transparent">Waiting for my approval <span class="badge badge-status-requested ms-1">2</span></a></li>
+<li class="nav-item ms-auto"><a class="nav-link px-1 d-flex align-items-center gap-1" href="wizard-a.html" style="color: #B3182A"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Create bulletin</a></li>
+</ul>
+</nav>
+</div>
+</div>
+
+<main class="container-xxl px-4 py-4">
+<p class="text-secondary mb-4">You’re a reviewer for Command Media in Advanced Technology. Approving publishes the bulletin to its audience right away.</p>
+
+<div class="d-flex flex-column gap-3 mb-5">
+<article class="card"><div class="card-body p-4">
+<div class="d-flex justify-content-between align-items-start mb-3">
+<div>
+<div class="d-flex gap-2 align-items-center mb-2"><span class="badge badge-type-red">Command Media</span><span class="badge badge-status-requested">In review</span><span class="small text-secondary">CM-2026-116</span></div>
+<h2 class="h5 mb-1">Engineering change board charter</h2>
+<div class="d-flex align-items-center gap-2 small text-secondary"><span class="avatar avatar-sm">JW</span>Julia Wren · submitted Nov 14 · effective Dec 8 · <span class="fw-semibold text-red">due back to author Nov 19</span></div>
+</div>
+<a href="wizard-a-review.html" class="btn btn-outline-secondary btn-sm">Open full bulletin</a>
+</div>
+<p class="small mb-3">Defines who sits on the change board, how often it meets, and which changes need board approval versus section-level approval.</p>
+<div class="mb-3"><label for="rn1" class="form-label">Notes to the author <span class="fw-normal text-secondary">(required to reject)</span></label><textarea id="rn1" class="form-control" rows="2" placeholder="What needs to change before this can be approved?"></textarea></div>
+<div class="d-flex gap-2">
+<button class="btn btn-primary" type="button">Approve &amp; publish</button>
+<button class="btn btn-outline-secondary" type="button">Reject with notes</button>
+<button class="btn btn-link" type="button">Reassign reviewer</button>
+</div>
+</div></article>
+
+<article class="card"><div class="card-body p-4">
+<div class="d-flex justify-content-between align-items-start mb-3">
+<div>
+<div class="d-flex gap-2 align-items-center mb-2"><span class="badge badge-type-red">Command Media</span><span class="badge badge-status-hold">Pending</span><span class="small text-secondary">CM-2026-117</span></div>
+<h2 class="h5 mb-1">Supplier first-article inspection requirements (Rev C)</h2>
+<div class="d-flex align-items-center gap-2 small text-secondary"><span class="avatar avatar-sm">SF</span>Samuel Fischer · submitted today · effective Jan 4</div>
+</div>
+<a href="wizard-a-review.html" class="btn btn-outline-secondary btn-sm">Open full bulletin</a>
+</div>
+<p class="small mb-3">Adds AS9102 form 3 requirements for additive parts and removes the paper submittal option.</p>
+<div class="d-flex gap-2">
+<button class="btn btn-dark" type="button">Start review</button>
+<button class="btn btn-link" type="button">Reassign reviewer</button>
+</div>
+</div></article>
+</div>
+
+<h2 class="h5 mb-3">My recent decisions</h2>
+<div class="border rounded" style="overflow-x: auto">
+<table class="table mb-0">
+<thead><tr><th scope="col">Number</th><th scope="col">Bulletin</th><th scope="col">Author</th><th scope="col">Decision</th><th scope="col">Date</th></tr></thead>
+<tbody>
+<tr><td class="small fw-semibold">PN-0484</td><td>New ESD wrist strap test frequency</td><td class="small">Daniel Okafor</td><td><span class="badge" style="background: #FFFFFF; color: #A81626; border: 1px solid #CD1C2F">Rejected</span></td><td class="small">Today</td></tr>
+<tr><td class="small fw-semibold">PN-0482</td><td>Updated peer review checklist for flight software builds</td><td class="small">Tomás Herrera</td><td><span class="badge badge-status-active">Approved</span></td><td class="small">Nov 11</td></tr>
+<tr><td class="small fw-semibold">CM-2026-110</td><td>Software configuration management plan template</td><td class="small">Kenji Ota</td><td><span class="badge badge-status-active">Approved</span></td><td class="small">Nov 8</td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</div>

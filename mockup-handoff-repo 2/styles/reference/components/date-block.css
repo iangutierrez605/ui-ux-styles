@@ -1,0 +1,52 @@
+/* =====================================================================
+   Date block (Lunch & Learn sessions)
+   Markup:
+     <div class="date-block upcoming">
+       <div class="m">Nov</div><div class="d">18</div><div class="w">Wed</div>
+     </div>
+   States: .upcoming (red header) | .past (grey header) | default (black)
+   ===================================================================== */
+.date-block {
+  flex: 0 0 auto;
+  width: 56px;
+  overflow: hidden;
+  border: var(--uxrd-border-width) solid var(--uxrd-color-grey-300);
+  border-radius: var(--uxrd-radius-md);
+  background-color: var(--uxrd-color-white);
+  text-align: center;
+}
+.date-block .m {
+  padding: 2px 0;
+  background-color: var(--uxrd-color-black);
+  color: var(--uxrd-color-white);
+  font-size: var(--uxrd-font-size-2xs);
+  font-weight: var(--uxrd-font-weight-solid);
+  letter-spacing: var(--uxrd-letter-spacing-caps);
+  text-transform: uppercase;
+}
+.date-block .d {
+  padding-top: var(--uxrd-spacer-1);
+  font-size: 1.375rem;
+  font-weight: var(--uxrd-font-weight-solid);
+  line-height: 1.1;
+}
+.date-block .w {
+  padding-bottom: var(--uxrd-spacer-1);
+  color: var(--uxrd-color-grey-700);
+  font-size: var(--uxrd-font-size-2xs);
+}
+.date-block.upcoming .m {
+  background-color: var(--uxrd-accent);
+}
+.date-block.past .m {
+  background-color: var(--uxrd-color-grey-600);
+}
+
+/* Small red dot + "Upcoming" label next to a session title */
+.upcoming-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--uxrd-radius-circle);
+  background-color: var(--uxrd-accent);
+}
